@@ -496,6 +496,11 @@
         "url": "https://ncdn.telewebion.ir/ifilm/live/playlist.m3u8",
         "label": "سرورمناسب ایران۱",
         "region": "iran"
+      },
+      {
+        "url": "https://live.presstv.co.uk/hls/ifilmfa.m3u8",
+        "label": "سرور UK",
+        "region": "worldwide"
       }
     ],
     "logo": "https://i.imgur.com/CZy4Cqi.png"
@@ -915,6 +920,11 @@
       {
         "url": "https://ncdn.telewebion.ir/irinn/live/playlist.m3u8",
         "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "http://185.9.2.18/chid_926/index.m3u8",
+        "label": "سرور۲",
         "region": "unknown"
       }
     ],
@@ -5392,5 +5402,411 @@
       }
     ],
     "logo": "https://i.imgur.com/INU92gi.png"
+  },
+  {
+    "id": "ara_tv",
+    "nameFa": "شبکه آرا",
+    "nameEn": "Ara TV",
+    "category": "اختصاصی تلوبیون",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/ara/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.ibb.co/dwSHt2SG/Ara.png"
+  },
+  {
+    "id": "energy_tv",
+    "nameFa": "انرژی",
+    "nameEn": "Energy",
+    "category": "اختصاصی تلوبیون",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/baenergy/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://static.telewebion.com/channelsLogo/9c150d8a-c4ab-4f72-9fb6-4e3fb65fc5ee/default"
+  },
+  {
+    "id": "golkhane_tv",
+    "nameFa": "گلخانه",
+    "nameEn": "Golkhane TV",
+    "category": "اختصاصی تلوبیون",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/golkhane/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://static.telewebion.com/channelsLogo/686599d8-c1ee-4557-aa72-b1293a21906d/default"
+  },
+  {
+    "id": "habib_tv",
+    "nameFa": "حبیب",
+    "nameEn": "Habib TV",
+    "category": "مذهبی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/habib/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.ibb.co/spZRy7mg/habib.png"
+  },
+  {
+    "id": "labbayk_tv",
+    "nameFa": "لبیک",
+    "nameEn": "Labbayk TV",
+    "category": "مذهبی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/labbayk/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://static.telewebion.com/channelsLogo/ZDVlODRiYjI3NWUyOTFmOGJmYjIwOTQyMDAyMzRkMmUzYjVmOGUyMTBhNTE0MGI5ZDAyOTMzZDdmZDQyNDM5OA/default"
+  },
+  {
+    "id": "nesfejahan",
+    "nameFa": "نصف جهان",
+    "nameEn": "Nesfejahan",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/nesfejahan/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/IsfahanTV.svg/960px-IsfahanTV.svg.png"
+  },
+  {
+    "id": "palestine_tv",
+    "nameFa": "فلسطین",
+    "nameEn": "Palestine TV",
+    "category": "برون مرزی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/palestine/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.ibb.co/svrZNZTX/Palestine.png"
+  },
+  {
+    "id": "roya_tv",
+    "nameFa": "رویا تی‌وی",
+    "nameEn": "Roya TV",
+    "category": "اختصاصی تلوبیون",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/iribu/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://static.telewebion.com/channelsLogo/0e3d7425-1a1b-47c4-b020-2e09a5fc2598/default"
+  },
+  {
+    "id": "sarbedaran",
+    "nameFa": "سربداران",
+    "nameEn": "Sarbedaran TV",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/sarbedaran/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://static.telewebion.com/channelsLogo/ad6e035d-4215-4d88-a25e-da6ff8e0526f/default"
+  },
+  {
+    "id": "tekyemadahi",
+    "nameFa": "تکیه مداحی",
+    "nameEn": "Tekyemadahi",
+    "category": "مذهبی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/tekyemadahi/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://static.telewebion.com/channelsLogo/d602596d-7b8d-48ef-8f51-9344b4ac0eb6/default"
+  },
+  {
+    "id": "velayat_tv",
+    "nameFa": "ولایت",
+    "nameEn": "Velayat TV",
+    "category": "مذهبی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/velayat/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://static.telewebion.com/channelsLogo/ae05de5b-9fe4-4012-900a-4d0763d6fafc/default"
+  },
+  {
+    "id": "ifilm_arabic",
+    "nameFa": "آی فیلم عربی",
+    "nameEn": "iFilm Arabic",
+    "category": "برون مرزی",
+    "sources": [
+      {
+        "url": "https://live.presstv.co.uk/hls/ifilmar.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png"
+  },
+  {
+    "id": "press_tv",
+    "nameFa": "پرس تی‌وی",
+    "nameEn": "Press TV",
+    "category": "برون مرزی",
+    "sources": [
+      {
+        "url": "https://live.presstv.co.uk/hls/presstv.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png"
+  },
+  {
+    "id": "press_tv_french",
+    "nameFa": "پرس تی‌وی فرانسوی",
+    "nameEn": "Press TV French",
+    "category": "برون مرزی",
+    "sources": [
+      {
+        "url": "https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png"
+  },
+  {
+    "id": "hispan_tv",
+    "nameFa": "هیسپن تی‌وی",
+    "nameEn": "Hispan TV",
+    "category": "برون مرزی",
+    "sources": [
+      {
+        "url": "https://cdnlive.presstv.ir/live/smil:live.smil/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Hispantv_logo.jpg"
+  },
+  {
+    "id": "iran_press",
+    "nameFa": "ایران پرس",
+    "nameEn": "Iran Press",
+    "category": "اخبار",
+    "sources": [
+      {
+        "url": "https://live.presstv.ir/hls/presstv_5_482/index.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/%D9%84%D9%88%DA%AF%D9%88_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86_%D9%BE%D8%B1%D8%B3.jpg/960px-%D9%84%D9%88%DA%AF%D9%88_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86_%D9%BE%D8%B1%D8%B3.jpg"
+  },
+  {
+    "id": "al_wilayah",
+    "nameFa": "الولایه",
+    "nameEn": "Al Wilayah",
+    "category": "مذهبی",
+    "sources": [
+      {
+        "url": "https://nl.livekadeh.com/hls2/alwilayah_tv.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/V8DYqMJ.png"
+  },
+  {
+    "id": "alkass_1",
+    "nameFa": "الکاس ۱",
+    "nameEn": "Alkass One",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png"
+  },
+  {
+    "id": "alkass_2",
+    "nameFa": "الکاس ۲",
+    "nameEn": "Alkass Two",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png"
+  },
+  {
+    "id": "alkass_3",
+    "nameFa": "الکاس ۳",
+    "nameEn": "Alkass Three",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png"
+  },
+  {
+    "id": "alkass_4",
+    "nameFa": "الکاس ۴",
+    "nameEn": "Alkass Four",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png"
+  },
+  {
+    "id": "alkass_5",
+    "nameFa": "الکاس ۵",
+    "nameEn": "Alkass Five",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png"
+  },
+  {
+    "id": "alkass_6",
+    "nameFa": "الکاس ۶",
+    "nameEn": "Alkass Six",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png"
+  },
+  {
+    "id": "alkass_7",
+    "nameFa": "الکاس ۷",
+    "nameEn": "Alkass Seven",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png"
+  },
+  {
+    "id": "alkass_8",
+    "nameFa": "الکاس ۸",
+    "nameEn": "Alkass Eight",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png"
+  },
+  {
+    "id": "alkass_9",
+    "nameFa": "الکاس ۹",
+    "nameEn": "Alkass Nine",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png"
+  },
+  {
+    "id": "alkass_10",
+    "nameFa": "الکاس ۱۰",
+    "nameEn": "Alkass Ten",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png"
+  },
+  {
+    "id": "alkass_shoof",
+    "nameFa": "الکاس شوف",
+    "nameEn": "Alkass SHOOF",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png"
+  },
+  {
+    "id": "alkass_shoof_2",
+    "nameFa": "الکاس شوف ۲",
+    "nameEn": "Alkass SHOOF 2",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png"
   }
 ]
