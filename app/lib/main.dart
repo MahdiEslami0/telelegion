@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:media_kit/media_kit.dart';
 
+import 'platform/fullscreen.dart';
 import 'platform/window_chrome.dart';
 import 'screens/home_screen.dart';
 import 'services/app_settings.dart';
@@ -14,6 +15,7 @@ Future<void> main() async {
   // Draw behind transparent status/navigation bars on Android and iOS.
   SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
   final settings = await AppSettings.load();
+  await AppFullscreen.instance.init();
   runApp(TelelegionApp(settings: settings, repository: ChannelRepository()));
 }
 

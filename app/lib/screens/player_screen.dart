@@ -7,6 +7,7 @@ import 'package:media_kit_video/media_kit_video.dart';
 
 import '../models/channel.dart';
 import '../platform/floating_player.dart';
+import '../platform/fullscreen.dart';
 import '../services/app_settings.dart';
 import '../services/source_ranker.dart';
 import '../models/category_meta.dart';
@@ -56,6 +57,7 @@ class _PlayerScreenState extends State<PlayerScreen> {
   void initState() {
     super.initState();
     _floating.active.addListener(_onFloatingChanged);
+    _fullscreen.active.addListener(_onFullscreenChanged);
     FocusManager.instance.addListener(_onFocusMoved);
     _player = Player(
       configuration: const PlayerConfiguration(
@@ -232,9 +234,15 @@ class _PlayerScreenState extends State<PlayerScreen> {
     _errorSub?.cancel();
     _posSub?.cancel();
     _floating.active.removeListener(_onFloatingChanged);
+    _fullscreen.active.removeListener(_onFullscreenChanged);
     FocusManager.instance.removeListener(_onFocusMoved);
     _floating.setAutoEnter(false);
     _floating.exit();
+    // Leaving the channel ends the full screen the player started (one the
+    // user set up before opening the channel stays).
+    if (_playerMadeFullscreen && _fullscreen.active.value) {
+      _fullscreen.setWindow(false);
+    }
     SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
     SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
     _player.dispose();
@@ -311,6 +319,40 @@ class _PlayerScreenState extends State<PlayerScreen> {
     if (mounted) Navigator.of(context).maybePop();
   }
 
+  // ─── Full screen ─────────────────────────────────────────────────────────
+
+  final _fullscreen = AppFullscreen.instance;
+
+  /// Whether the desktop full screen was started from this player.
+  bool _playerMadeFullscreen = false;
+
+  void _onFullscreenChanged() {
+    if (!_fullscreen.active.value) _playerMadeFullscreen = false;
+    setState(() {});
+  }
+
+  void _toggleFullscreen() {
+    if (_isFloating || !_fullscreen.isAvailable(context)) return;
+    final enter = !_fullscreen.isOn(context);
+    if (AppFullscreen.isWindowBased) {
+      _playerMadeFullscreen = enter;
+      _fullscreen.setWindow(enter);
+    } else {
+      _fullscreen.setPhoneLandscape(enter);
+    }
+    _bumpChrome();
+  }
+
+  void _escape() {
+    if (_isFloating) {
+      _floating.exit();
+    } else if (AppFullscreen.isWindowBased && _fullscreen.active.value) {
+      _fullscreen.setWindow(false);
+    } else {
+      Navigator.of(context).maybePop();
+    }
+  }
+
   void _toggleChrome() {
     if (_showChrome) {
       _chromeTimer?.cancel();
@@ -325,6 +367,7 @@ class _PlayerScreenState extends State<PlayerScreen> {
     final dark = buildAppTheme(Brightness.dark);
     final floating = _isFloating;
     final systemControls = floating && _floating.systemControls;
+    final canFullscreen = _fullscreen.isAvailable(context);
 
     return Theme(
       data: dark,
@@ -334,12 +377,13 @@ class _PlayerScreenState extends State<PlayerScreen> {
             _player.playOrPause();
             _bumpChrome();
           },
-          const SingleActivator(LogicalKeyboardKey.escape): () =>
-              floating ? _floating.exit() : Navigator.of(context).maybePop(),
+          const SingleActivator(LogicalKeyboardKey.escape): _escape,
           const SingleActivator(LogicalKeyboardKey.keyN): () =>
               _failover(reason: 'تعویض دستی'),
           const SingleActivator(LogicalKeyboardKey.keyS): _showSources,
-          const SingleActivator(LogicalKeyboardKey.keyF): () =>
+          if (canFullscreen)
+            const SingleActivator(LogicalKeyboardKey.keyF): _toggleFullscreen,
+          const SingleActivator(LogicalKeyboardKey.keyL): () =>
               SettingsScope.read(context).toggleFavorite(widget.channel.id),
           if (_floating.isSupported)
             const SingleActivator(LogicalKeyboardKey.keyP): _toggleFloating,
@@ -382,8 +426,12 @@ class _PlayerScreenState extends State<PlayerScreen> {
               child: GestureDetector(
                 behavior: HitTestBehavior.opaque,
                 onTap: systemControls ? null : _toggleChrome,
+                // Double-click: full screen on desktop (as in most video
+                // players), play/pause on touch screens.
                 onDoubleTap: floating
                     ? _floating.exit
+                    : AppFullscreen.isWindowBased
+                    ? _toggleFullscreen
                     : () => _player.playOrPause(),
                 // In the mini player the whole video moves the window.
                 onPanStart: floating ? (_) => _floating.dragStart() : null,
@@ -462,6 +510,10 @@ class _PlayerScreenState extends State<PlayerScreen> {
                                         onNext: () =>
                                             _failover(reason: 'تعویض دستی'),
                                         onSources: _showSources,
+                                        fullscreen: canFullscreen
+                                            ? _fullscreen.isOn(context)
+                                            : null,
+                                        onFullscreen: _toggleFullscreen,
                                       ),
                                     ],
                                   ),
@@ -771,6 +823,8 @@ class _BottomBar extends StatelessWidget {
     required this.onTogglePlay,
     required this.onNext,
     required this.onSources,
+    required this.fullscreen,
+    required this.onFullscreen,
   });
 
   final StreamSource? active;
@@ -781,6 +835,10 @@ class _BottomBar extends StatelessWidget {
   final VoidCallback onTogglePlay;
   final VoidCallback onNext;
   final VoidCallback onSources;
+
+  /// Null where the platform has no full-screen control.
+  final bool? fullscreen;
+  final VoidCallback onFullscreen;
 
   @override
   Widget build(BuildContext context) {
@@ -874,6 +932,20 @@ class _BottomBar extends StatelessWidget {
                           'سورس ${faDigits(activeIndex + 1)} از ${faDigits(sourceCount)}',
                         ),
                       ),
+                if (fullscreen != null) ...[
+                  const SizedBox(width: 8),
+                  IconButton.filledTonal(
+                    tooltip: fullscreen!
+                        ? 'خروج از تمام‌صفحه (F)'
+                        : 'تمام‌صفحه (F)',
+                    onPressed: onFullscreen,
+                    icon: Icon(
+                      fullscreen!
+                          ? Icons.fullscreen_exit_rounded
+                          : Icons.fullscreen_rounded,
+                    ),
+                  ),
+                ],
               ],
             ),
           ),

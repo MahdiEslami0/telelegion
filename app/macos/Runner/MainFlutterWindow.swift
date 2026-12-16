@@ -13,6 +13,7 @@ class MainFlutterWindow: NSWindow {
   private var normalMinSize = NSSize(width: 420, height: 560)
   /// Window frame to return to when leaving the floating mini player.
   private var frameBeforeMini: NSRect?
+  private var fullscreenChannel: FlutterMethodChannel?
 
   override func awakeFromNib() {
     let flutterViewController = FlutterViewController()
@@ -26,6 +27,7 @@ class MainFlutterWindow: NSWindow {
     titleVisibility = .hidden
     titlebarAppearsTransparent = true
     styleMask.insert(.fullSizeContentView)
+    collectionBehavior = [.fullScreenPrimary]
     minSize = normalMinSize
 
     // The Flutter view swallows clicks in the title bar area, so a thin strip
@@ -69,9 +71,49 @@ class MainFlutterWindow: NSWindow {
       }
     }
 
+    // Full screen from the player; the green button's changes are reported
+    // back so the player's control stays in sync.
+    let fullscreenChannel = FlutterMethodChannel(
+      name: "telelegion/fullscreen",
+      binaryMessenger: flutterViewController.engine.binaryMessenger)
+    fullscreenChannel.setMethodCallHandler { [weak self] call, result in
+      guard let self else { return result(nil) }
+      switch call.method {
+      case "get":
+        result(self.isFullScreen)
+      case "set":
+        let enable = (call.arguments as? Bool) ?? false
+        if self.frameBeforeMini != nil { self.exitMiniPlayer() }
+        if enable != self.isFullScreen { self.toggleFullScreen(nil) }
+        result(nil)
+      default:
+        result(FlutterMethodNotImplemented)
+      }
+    }
+    self.fullscreenChannel = fullscreenChannel
+    for (name, on) in [
+      (NSWindow.didEnterFullScreenNotification, true),
+      (NSWindow.didExitFullScreenNotification, false),
+    ] {
+      NotificationCenter.default.addObserver(forName: name, object: self, queue: .main) {
+        [weak self] _ in self?.fullScreenChanged(on)
+      }
+    }
+
     RegisterGeneratedPlugins(registry: flutterViewController)
 
     super.awakeFromNib()
+  }
+
+  // MARK: Full screen
+
+  private var isFullScreen: Bool { styleMask.contains(.fullScreen) }
+
+  private func fullScreenChanged(_ on: Bool) {
+    // The drag strip would only block clicks at the top of a full-screen
+    // window, where the title bar slides in over the content instead.
+    dragStrip?.isHidden = on || frameBeforeMini != nil
+    fullscreenChannel?.invokeMethod("changed", arguments: on)
   }
 
   // MARK: Floating mini player
@@ -112,7 +154,7 @@ class MainFlutterWindow: NSWindow {
     guard let restore = frameBeforeMini else { return }
     frameBeforeMini = nil
     level = .normal
-    collectionBehavior = []
+    collectionBehavior = [.fullScreenPrimary]
     trafficLights.forEach { $0.isHidden = false }
     dragStrip?.isHidden = false
     resizeIncrements = NSSize(width: 1, height: 1)  // clears the aspect ratio

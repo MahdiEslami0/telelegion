@@ -2,6 +2,8 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
+import 'fullscreen.dart';
+
 /// Must match `titleBarHeight` in macos/Runner/MainFlutterWindow.swift.
 const double kMacTitleBarHeight = 28;
 
@@ -16,7 +18,8 @@ bool get _isMobile =>
 /// * macOS — the native title bar is transparent (see MainFlutterWindow), so
 ///   the title bar height is added to the top safe-area inset, keeping content
 ///   clear of the traffic lights while backgrounds run to the top edge. The
-///   window appearance follows the app's own light/dark setting.
+///   window appearance follows the app's own light/dark setting. In full
+///   screen the inset is dropped.
 /// * Android / iOS — status and navigation bars are transparent with icons
 ///   that contrast with the current theme.
 class WindowChrome extends StatefulWidget {
@@ -46,16 +49,25 @@ class _WindowChromeState extends State<WindowChrome> {
 
     if (_isMacOS) {
       _syncMacAppearance(brightness);
-      final mq = MediaQuery.of(context);
-      return MediaQuery(
-        data: mq.copyWith(
-          padding: mq.padding.copyWith(
-            top: mq.padding.top + kMacTitleBarHeight,
-          ),
-          viewPadding: mq.viewPadding.copyWith(
-            top: mq.viewPadding.top + kMacTitleBarHeight,
-          ),
-        ),
+      // In full screen the title bar slides in over the content on demand,
+      // so nothing needs to stay clear of it.
+      return ValueListenableBuilder<bool>(
+        valueListenable: AppFullscreen.instance.active,
+        builder: (context, fullscreen, child) {
+          if (fullscreen) return child!;
+          final mq = MediaQuery.of(context);
+          return MediaQuery(
+            data: mq.copyWith(
+              padding: mq.padding.copyWith(
+                top: mq.padding.top + kMacTitleBarHeight,
+              ),
+              viewPadding: mq.viewPadding.copyWith(
+                top: mq.viewPadding.top + kMacTitleBarHeight,
+              ),
+            ),
+            child: child!,
+          );
+        },
         child: widget.child,
       );
     }

@@ -1,6 +1,7 @@
 package com.telelegion.telelegion
 
 import android.app.PictureInPictureParams
+import android.app.UiModeManager
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.content.res.Configuration
@@ -38,6 +39,10 @@ class MainActivity : FlutterActivity() {
                         result.success(null)
                     }
                     "primaryAbi" -> result.success(Build.SUPPORTED_ABIS.firstOrNull())
+                    "isTelevision" -> result.success(
+                        (getSystemService(UI_MODE_SERVICE) as UiModeManager).currentModeType ==
+                            Configuration.UI_MODE_TYPE_TELEVISION,
+                    )
                     "installApk" -> {
                         val path = call.argument<String>("path")
                         result.success(path != null && installApk(File(path)))
