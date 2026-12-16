@@ -1,0 +1,5396 @@
+[
+  {
+    "id": "fun_plus",
+    "nameFa": "فان پلاس",
+    "nameEn": "Fun Plus",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "https://cp12.adabmedia.com/hls/funplus/stream.m3u8",
+        "label": "سرورمناسب ایران",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/funplus/stream.m3u8",
+        "label": "سرور مناسب ایران ۲",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png"
+  },
+  {
+    "id": "gem_series",
+    "nameFa": "جم سریس",
+    "nameEn": "Gem Series",
+    "category": "شبکه های جم",
+    "sources": [
+      {
+        "url": "https://stream.bitaneshan.com/play/_a_F0aS_nq4xe05_KK8JiA__/stream_1.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/live1/stream.m3u8",
+        "label": "سرورمناسب ایران۱",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/live1/stream.m3u8",
+        "label": "سرورمناسب ایران۲",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://gemgroup.tv/assets/images/channels/icon_33.png"
+  },
+  {
+    "id": "iran_international",
+    "nameFa": "ایران اینترنشنال",
+    "nameEn": "Iran International",
+    "category": "اخبار",
+    "sources": [
+      {
+        "url": "https://d234zyvf3b6a4t.cloudfront.net/out/v1/abe3211a88b84dafa7a48b8fb2678895/index.m3u8",
+        "label": "سرور1",
+        "region": "iran"
+      },
+      {
+        "url": "https://dev-live.livetvstream.co.uk/LS-63503-4/index.m3u8",
+        "label": "سرور2 (نیازبه فیلترشکن)",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://live.playstop.me/LS-63503-4/index.m3u8",
+        "label": "سرور3 (نیازبه فیلترشکن)",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://live.playstop.me/1816184091/chunklist_b1196000.m3u8",
+        "label": "سرور4 (نیازبه فیلترشکن)",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://1681299670.rsc.cdn77.org/LS-63503-4/index.m3u8",
+        "label": "سرور5 (نیازبه فیلترشکن)",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL.m3u8",
+        "label": "سرورمناسب ایران",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/55RpaF3.png"
+  },
+  {
+    "id": "music24",
+    "nameFa": "موزیک ویدیو 24",
+    "nameEn": "Music24",
+    "category": "موزیک",
+    "sources": [
+      {
+        "url": "http://46.245.122.7:8080/hls/MusicVideo24/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/MusicVideo24/stream.m3u8",
+        "label": "سرور مناسب ایران ۲",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/MusicVideo24/stream.m3u8",
+        "label": "سرورمناسب ایران۱",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/tTCuczU.png"
+  },
+  {
+    "id": "radio_javan",
+    "nameFa": "رادیو جوان",
+    "nameEn": "Radio Javan",
+    "category": "موزیک",
+    "sources": [
+      {
+        "url": "https://rjtvhls.wns.live/hls/stream.m3u8",
+        "label": "سرورمناسب خارج۱",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/rjavan/stream.m3u8",
+        "label": "سرورمناسب ایران۱",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/rjavan/stream.m3u8",
+        "label": "سرورمناسب ایران۲",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/a1zuW2C.png"
+  },
+  {
+    "id": "tunnelzaman_tv",
+    "nameFa": "تونل زمان (خاطره ها)",
+    "nameEn": "TunnelZaman TV",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "http://46.245.122.7:8080/hls/TunnelZaman/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/TunnelZaman/stream.m3u8",
+        "label": "سرور مناسب ایران ۲",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/TunnelZaman/stream.m3u8",
+        "label": "سرورمناسب ایران۱",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "shabake_3",
+    "nameFa": "شبکه سه",
+    "nameEn": "Shabake 3",
+    "category": "سراسری",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/tv3/live/playlist.m3u8",
+        "label": "سرورمناسب ایران۲",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp11.adabmedia.com/hls2/tv3test.m3u8",
+        "label": "سرور مناسب ایران ۱",
+        "region": "iran"
+      },
+      {
+        "url": "https://10g.vitarani.com/live/FP7oW6TLcI0Ok4bEXB1z7w__/master.m3u8",
+        "label": "سرورمناسب خارج۱",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/QN0SMt4.png"
+  },
+  {
+    "id": "mbc_persia",
+    "nameFa": "ام بی سی پرشیا",
+    "nameEn": "MBC Persia",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://hls.mbcpersia.live/hls/stream.m3u8",
+        "label": "سرورمناسب خارج",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/mbpersia/stream.m3u8",
+        "label": "سرور مناسب ایران ۲",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/mbpersia/stream.m3u8",
+        "label": "سرورمناسب ایران۱",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/4FXiyjn.png"
+  },
+  {
+    "id": "ravi_tv",
+    "nameFa": "راوی تیوی",
+    "nameEn": "Ravi TV",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "https://hls.ravitv.com/hls/stream.m3u8",
+        "label": "سرورمناسب خارج",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/ravitv/stream.m3u8",
+        "label": "سرور مناسب ایران ۲",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/ravitv/stream.m3u8",
+        "label": "سرورمناسب ایران۱",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/Sdvg5h2.png"
+  },
+  {
+    "id": "khatereh_tv",
+    "nameFa": "شبکه خاطره",
+    "nameEn": "Khatereh TV",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "http://46.245.122.7:8080/hls/khatereh/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/khatereh/stream.m3u8",
+        "label": "سرور مناسب ایران ۲",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/khatereh/stream.m3u8",
+        "label": "سرورمناسب ایران۱",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "gem_bollywood",
+    "nameFa": "جم بالیوود",
+    "nameEn": "Gem Bollywood",
+    "category": "شبکه های جم",
+    "sources": [
+      {
+        "url": "http://46.245.122.7:8080/hls/live2/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/play/TVtCS71N8xTA4ymgp9u19g__/stream_1.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/live2/stream.m3u8",
+        "label": "سرورمناسب ایران۱",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/live2/stream.m3u8",
+        "label": "سرورمناسب ایران۲",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/2XASeBk.png"
+  },
+  {
+    "id": "gem_food",
+    "nameFa": "جم فود",
+    "nameEn": "Gem Food",
+    "category": "شبکه های جم",
+    "sources": [
+      {
+        "url": "http://46.245.122.7:8080/hls/gmfood/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/gmfood/stream.m3u8",
+        "label": "سرور مناسب ایران ۲",
+        "region": "iran"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/play/4Ja_ndL9i6IpM09k9i_nAg__/stream_1.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/gmfood/stream.m3u8",
+        "label": "سرورمناسب ایران1",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/SMtSinK.png"
+  },
+  {
+    "id": "gem_food_2",
+    "nameFa": "جم فود 2",
+    "nameEn": "Gem Food 2",
+    "category": "شبکه های جم",
+    "sources": [
+      {
+        "url": "http://46.245.122.7:8080/hls/gmfood2/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/gmfood2/stream.m3u8",
+        "label": "سرور مناسب ایران ۲",
+        "region": "iran"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/play/JsTnQiZTcsXsZS8vu2vybg__/master.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/gmfood2/stream.m3u8",
+        "label": "سرورمناسب ایران1",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/SMtSinK.png"
+  },
+  {
+    "id": "rubix_tv",
+    "nameFa": "روبیکس",
+    "nameEn": "RUBIX TV",
+    "category": "شبکه های جم",
+    "sources": [
+      {
+        "url": "http://46.245.122.7:8080/hls/RUB/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/live/VTFD8oMFwg3rLG_Q_krU3Q__/stream_1.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/RUB/stream.m3u8",
+        "label": "سرورمناسب ایران۱",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/RUB/stream.m3u8",
+        "label": "سرورمناسب ایران۲",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/P9uH9b8.png"
+  },
+  {
+    "id": "gem_tv",
+    "nameFa": "جم تیوی",
+    "nameEn": "Gem TV",
+    "category": "شبکه های جم",
+    "sources": [
+      {
+        "url": "http://46.245.122.7:8080/hls/live4/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/play/jACw8MTRewXqkRw_MhzFnA__/stream_1.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/live4/stream.m3u8",
+        "label": "سرورمناسب ایران۱",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/live4/stream.m3u8",
+        "label": "سرورمناسب ایران۲",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://gemgroup.tv/assets/images/channels/icon_17.png"
+  },
+  {
+    "id": "your_time",
+    "nameFa": "شبکه یورتایم",
+    "nameEn": "Your time",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "https://live.yourtime.tv/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/ytime/stream.m3u8",
+        "label": "سرور مناسب ایران ۲",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/ytime/stream.m3u8",
+        "label": "سرورمناسب ایران1",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/X38vWJ1.png"
+  },
+  {
+    "id": "river",
+    "nameFa": "ریور",
+    "nameEn": "River",
+    "category": "شبکه های جم",
+    "sources": [
+      {
+        "url": "http://46.245.122.7:8080/hls/RIV/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/play/_BtbWCC1rQ8iz_9Pqw3v7A__/stream_1.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/RIV/stream.m3u8",
+        "label": "سرورمناسب ایران۱",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/RIV/stream.m3u8",
+        "label": "سرورمناسب ایران۲",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/uq2j5U1.png"
+  },
+  {
+    "id": "sl2_tv",
+    "nameFa": "اس ال تی‌وی 2",
+    "nameEn": "SL2 TV",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "http://46.245.122.7:8080/hls/sl2/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://sltwohls.wns.live/hls/stream.m3u8",
+        "label": "سرور مناسب خارج",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/sl2/stream.m3u8",
+        "label": "سرورمناسب ایران1",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/sl2/stream.m3u8",
+        "label": "سرورمناسب ایران۲",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/BVuUx5R.jpg"
+  },
+  {
+    "id": "ifilm1",
+    "nameFa": "آی فیلم ۱",
+    "nameEn": "ifilm1",
+    "category": "سراسری",
+    "sources": [
+      {
+        "url": "https://live.presstv.ir/hls/ifilmfa.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://live.presstv.ir/hls/ifilmen.m3u8",
+        "label": "آی‌فیلم‌انگلیسی",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://ncdn.telewebion.ir/ifilm/live/playlist.m3u8",
+        "label": "سرورمناسب ایران۱",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/CZy4Cqi.png"
+  },
+  {
+    "id": "gem_drama",
+    "nameFa": "جم دراما",
+    "nameEn": "Gem Drama",
+    "category": "شبکه های جم",
+    "sources": [
+      {
+        "url": "http://46.245.122.7:8080/hls/drama/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/drama/stream.m3u8",
+        "label": "سرور مناسب ایران ۲",
+        "region": "iran"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/play/dq1jFpJFtGJoQMoBSywbWg__/stream_1.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/drama/stream.m3u8",
+        "label": "سرورمناسب ایران۱",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://gemgroup.tv/assets/images/channels/icon_7.png"
+  },
+  {
+    "id": "ekran_movie",
+    "nameFa": "اکران مووی",
+    "nameEn": "Ekran Movie",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "http://46.245.122.7:8080/hls/ekranm/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/ekranm/stream.m3u8",
+        "label": "سرور مناسب ایران ۲",
+        "region": "iran"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/play/QG5qgUo6kIuQjklFE933EQ__/stream_1.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/ekranm/stream.m3u8",
+        "label": "سرورمناسب ایران1",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.ibb.co/WNyssx28/Screenshot-2025-05-18-211143.png"
+  },
+  {
+    "id": "gem_sport",
+    "nameFa": "جم اسپرت",
+    "nameEn": "Gem Sport",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "https://10g.vitarani.com/live/v_7c79_XGyehukYozgX4kQ__/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://stream1.liveland.af/hls/tv/gem-sport/playlist.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      },
+      {
+        "url": "http://91.107.155.81/live/BmjG6meUcn3VzH2s9W1pDg__/master.m3u8",
+        "label": "سرورمناسب ایران۱",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://www.gemgroup.tv/assets/images/channels/icon_34.png"
+  },
+  {
+    "id": "today_tv",
+    "nameFa": "تودی تی‌وی",
+    "nameEn": "Today TV",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://glserver1.tamashaland.com/live/mvEGFIb3XPh3iGzqNN55KQ__/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://live.ontodaytv.com/hls/ontoday.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/MYoosNo.png"
+  },
+  {
+    "id": "oxir",
+    "nameFa": "اکسیر فارسی",
+    "nameEn": "Oxir",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://hls.oxir.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/MGMhUDx.png"
+  },
+  {
+    "id": "icnet_1",
+    "nameFa": "آی سی نت1",
+    "nameEn": "icnet 1",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://icnet1hls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/aeS4Sjv.png"
+  },
+  {
+    "id": "icnet_2",
+    "nameFa": "آی سی نت2",
+    "nameEn": "icnet 2",
+    "category": "مذهبی",
+    "sources": [
+      {
+        "url": "https://icnet2hls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/Ke5xn4E.png"
+  },
+  {
+    "id": "icnet_3",
+    "nameFa": "آی سی نت3",
+    "nameEn": "icnet 3",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://ic3hls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/YRiulCU.png"
+  },
+  {
+    "id": "persiana_sport_1",
+    "nameFa": "پرشیانا اسپورت 1",
+    "nameEn": "Persiana Sport 1",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "https://river.ardanmi.com/live/vQTAfWoWbAb1TR1c4res9Q__/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://gemtv.ardanmi.com/live/vQTAfWoWbAb1TR1c4res9Q__/master.m3u8",
+        "label": "سرور 5",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://gemextra.tamashaland.com/live/5S5Wt2oXCw8_dPJ32SnWSw__/master.m3u8",
+        "label": "سرور 6",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://per-sp-server-app.tabestani.com/live/Sc4bza0mjeMIpu4nn6DrHg__/master.m3u8",
+        "label": "سرور2",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/play/oD3lmPUCdzEEdL_Mp4QK5Q__/stream_1.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://cp11.adabmedia.com/hls2/persiana.m3u8",
+        "label": "سرورمناسب ایران۱",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/CZy4Cqi.png"
+  },
+  {
+    "id": "persiana_sport_2",
+    "nameFa": "پرشیانا اسپورت 2",
+    "nameEn": "Persiana Sport 2",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "https://serversecond.ardanmi.com/live/YavvmpVcljm7IIlOrHqr_w__/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://gemseries.ardanmi.com/live/tQYSGdirmBOdgv_BnYPX7w__/master.m3u8",
+        "label": "سرور ۱",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://gg.hls2.xyz/live/Persiana%20Sports2/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTAvMjYvMjAyNiAxMDoxMDowMyBBTSZoYXNoX3ZhbHVlPTFYQnJnMnNEa3BWKzFIUE9HaDlmeWc9PSZ2YWxpZG1pbnV0ZXM9MzA=",
+        "label": "سرورخارج",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/play/qLz4OHmLcc5JShZP684pwA__/stream_1.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/FJBL6zI.png"
+  },
+  {
+    "id": "persiana_sport_3",
+    "nameFa": "پرشیانا اسپورت 3",
+    "nameEn": "Persiana Sport 3",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "https://persia-varzesh3.ardanmi.com/live/E8YWLG_ua8uahNgp9RQPFw__/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/play/gOEm13N_4_s9FnFiizvHmg__/stream_1.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/YRiulCU.png"
+  },
+  {
+    "id": "persiana_sport_4",
+    "nameFa": "پرشیانا اسپورت 4",
+    "nameEn": "Persiana Sport 4",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "https://persia-varzesh4.ardanmi.com/live/rriPKConovyZYqcJW6Av8A__/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/play/2XvA70UVb09xXRPxh4bIvQ__/stream_1.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/5KlJk5n.png"
+  },
+  {
+    "id": "gem_classic",
+    "nameFa": "جم کلاسیک",
+    "nameEn": "Gem Classic",
+    "category": "شبکه های جم",
+    "sources": [
+      {
+        "url": "http://46.245.122.7:8080/hls/gmcl/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/gmcl/stream.m3u8",
+        "label": "سرورمناسب ایران",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/gmcl/stream.m3u8",
+        "label": "سرورمناسب ایران۱",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/25BhuOf.png"
+  },
+  {
+    "id": "sl1_tv",
+    "nameFa": "اس ال تی‌وی 1",
+    "nameEn": "SL1 TV",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://slonehls.wns.live/hls/stream.m3u8",
+        "label": "سرور 1",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://piraxy.tamashaland.com/cors?url=https://slonehls.wns.live/hls/stream.m3u8",
+        "label": "سرور 2",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/n9cuM2W.jpg"
+  },
+  {
+    "id": "ava_family",
+    "nameFa": "آوا فمیلی",
+    "nameEn": "AVA Family",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "https://familyhls.avatv.live/hls/stream.m3u8",
+        "label": "سرور1",
+        "region": "iran"
+      },
+      {
+        "url": "https://ca-rt.onetvapi.win:8443/AVAFamily/index-0.m3u8?token=onetv202",
+        "label": "سرور2",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/dLSKBEn.png"
+  },
+  {
+    "id": "itn",
+    "nameFa": "آی تی ان",
+    "nameEn": "ITN",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "https://itnhls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/U4sKHWy.png"
+  },
+  {
+    "id": "pmc",
+    "nameFa": "پی ام سی",
+    "nameEn": "PMC",
+    "category": "موزیک",
+    "sources": [
+      {
+        "url": "http://46.245.122.7:8080/hls/pm30/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/pm30/stream.m3u8",
+        "label": "سرور مناسب ایران ۲",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/pm30/stream.m3u8",
+        "label": "سرورمناسب ایران1",
+        "region": "iran"
+      },
+      {
+        "url": "https://pmchls.wns.live/hls/stream.m3u8",
+        "label": "سرورمناسب خارج",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/AbrHI7K.png"
+  },
+  {
+    "id": "sun_music",
+    "nameFa": "سان موریک",
+    "nameEn": "Sun Music",
+    "category": "موزیک",
+    "sources": [
+      {
+        "url": "https://hls.sunmusic.live/hls/stream.m3u8",
+        "label": "سرورمناسب خارج۱",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://ca.onetvapi.win:8443/hls.sunmusic.live/hls/stream.m3u8?token=onetv202",
+        "label": "سرورمناسب خارج۲",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Udaya_Music.png"
+  },
+  {
+    "id": "gem_nature",
+    "nameFa": "جم نیچر",
+    "nameEn": "Gem Nature",
+    "category": "شبکه های جم",
+    "sources": [
+      {
+        "url": "https://gems1.ardanmi.com/live/zboEg8jrQiNpGbtpGIfqvQ__/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/play/YxA_8AArlqCLaxOX5sjbhw__/master.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/ENvOMDQ.png"
+  },
+  {
+    "id": "shabake_khabar",
+    "nameFa": "شبکه خبر",
+    "nameEn": "Shabake Khabar",
+    "category": "سراسری",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/irinn/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/8tzsC9h.png"
+  },
+  {
+    "id": "mtc",
+    "nameFa": "ام تی سی",
+    "nameEn": "MTC",
+    "category": "موزیک",
+    "sources": [
+      {
+        "url": "http://46.245.122.7:8080/hls/mtc/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/mtc/stream.m3u8",
+        "label": "سرور مناسب ایران ۱",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/mtc/stream.m3u8",
+        "label": "سرورمناسب ایران۲",
+        "region": "iran"
+      },
+      {
+        "url": "https://mtchls.wns.live/hls/stream.m3u8",
+        "label": "سرورمناسب خارج۱",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/JxoAR4j.png"
+  },
+  {
+    "id": "ava_series",
+    "nameFa": "آوا سریس",
+    "nameEn": "AVA Series",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://10g.vitarani.com/live/j_fHB9WUAwH2PXnoAsnEDw__/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://ca.onetvapi.win:8443/avaserieshls.wns.live/hls/stream.m3u8?token=onetv202",
+        "label": "سرور 3",
+        "region": "iran"
+      },
+      {
+        "url": "https://avaserieshls.wns.live/hls/stream.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/8AfAfZE.png"
+  },
+  {
+    "id": "ifilm_2",
+    "nameFa": "آی فیلم ۲",
+    "nameEn": "Ifilm 2",
+    "category": "سراسری",
+    "sources": [
+      {
+        "url": "https://live.presstv.co.uk/hls/ifilm2.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/c/ce/Ifilm2logo.png"
+  },
+  {
+    "id": "tv8",
+    "nameFa": "تی‌وی ۸",
+    "nameEn": "TV8",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png"
+  },
+  {
+    "id": "show_tv",
+    "nameFa": "شو تی‌وی",
+    "nameEn": "Show TV",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/1l7SCCu.png"
+  },
+  {
+    "id": "star_tv",
+    "nameFa": "استار تی‌وی",
+    "nameEn": "Star Tv",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=startv_web&ce=3",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/QsuShOf.png"
+  },
+  {
+    "id": "daristv",
+    "nameFa": "داتیس تی‌وی",
+    "nameEn": "DarisTV",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://ronhls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "meta_film",
+    "nameFa": "متا فیلم",
+    "nameEn": "Meta Film",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://metafilmhls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/DGKCqWC.png"
+  },
+  {
+    "id": "t2_tv",
+    "nameFa": "تی ۲ تی‌وی",
+    "nameEn": "T2 tv",
+    "category": "موزیک",
+    "sources": [
+      {
+        "url": "https://t2hls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://ca.onetvapi.win:8443/t2hls.wns.live/hls/stream.m3u8?token=onetv202",
+        "label": "سرور 1",
+        "region": "iran"
+      },
+      {
+        "url": "https://maxtvhls.wns.live/hls/stream.m3u8",
+        "label": "سرور 2",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/Wu8MBb7.png"
+  },
+  {
+    "id": "fx_movies",
+    "nameFa": "اف ایکس مووی",
+    "nameEn": "Fx Movies",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://fxhls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/fx1/stream.m3u8",
+        "label": "سرورمناسب ایران1",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/fx1/stream.m3u8",
+        "label": "سرورمناسب ایران2",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/Il5QCBh.png"
+  },
+  {
+    "id": "fx_cartoon",
+    "nameFa": "اف ایکس کارتون",
+    "nameEn": "FX Cartoon",
+    "category": "کودک و نوجوان",
+    "sources": [
+      {
+        "url": "http://46.245.122.7:8080/hls/fx2/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://toonixhls.wns.live/hls/stream.m3u8",
+        "label": "سرور مناسب خارج",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/fx2/stream.m3u8",
+        "label": "سرورمناسب ایران۱",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/fx2/stream.m3u8",
+        "label": "سرورمناسب ایران۲",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png"
+  },
+  {
+    "id": "shabake_tamasha",
+    "nameFa": "شبکه تماشا",
+    "nameEn": "Shabake Tamasha",
+    "category": "سراسری",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/SVkDShV.png"
+  },
+  {
+    "id": "4u_family",
+    "nameFa": "فوریو فمیلی",
+    "nameEn": "4U Family",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "http://46.245.122.7:8080/hls/4utv/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://familyhls.4utv.live/hls/stream.m3u8",
+        "label": "سرور مناسب خارج",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/4utv/stream.m3u8",
+        "label": "سرورمناسب ایران1",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/4utv/stream.m3u8",
+        "label": "سرورمناسب ایران2",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/5KlJk5n.png"
+  },
+  {
+    "id": "iran_nama",
+    "nameFa": "ایران نما",
+    "nameEn": "Iran Nama",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://iran613hls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "persiana_iranian",
+    "nameFa": "پرشیانا ایرانیان",
+    "nameEn": "Persiana Iranian",
+    "category": "پرشیانا",
+    "sources": [
+      {
+        "url": "https://irhls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/vqrrpBi.png"
+  },
+  {
+    "id": "4u_tv",
+    "nameFa": "فوریو تی‌وی",
+    "nameEn": "4U TV",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "https://hls.4utv.live/hls/stream.m3u8",
+        "label": "سرور ۱",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://ca.onetvapi.win:8443/hls.4utv.live/hls/stream.m3u8?token=onetv202",
+        "label": "سرور ۲",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://seeklogo.com/images/C/channel-4u-maxstream-logo-E4A5CAF8C2-seeklogo.com.png"
+  },
+  {
+    "id": "shabake_sahand",
+    "nameFa": "شبکه سهند",
+    "nameEn": "Shabake Sahand",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/sahand/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/3/37/Tabriz_Sahand.svg/960px-Tabriz_Sahand.svg.png"
+  },
+  {
+    "id": "persiana_cinema",
+    "nameFa": "پرشیانا سینما",
+    "nameEn": "Persiana Cinema",
+    "category": "پرشیانا",
+    "sources": [
+      {
+        "url": "https://cinehls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/hgIro9r.png"
+  },
+  {
+    "id": "kanal_d",
+    "nameFa": "کانال دی",
+    "nameEn": "Kanal D",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/9o1atM6.png"
+  },
+  {
+    "id": "bbc_persian",
+    "nameFa": "بی بی سی فارسی",
+    "nameEn": "BBC Persian",
+    "category": "اخبار",
+    "sources": [
+      {
+        "url": "https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/t=3840/v=pv14/b=5070016/main.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/4uTMnPb.png"
+  },
+  {
+    "id": "cinex",
+    "nameFa": "ساینکس",
+    "nameEn": "Cinex",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://gcinemahls.wns.live/hls/stream.m3u8",
+        "label": "سرور1",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/gnc/stream.m3u8",
+        "label": "سرورمناسب ایران۱",
+        "region": "iran"
+      },
+      {
+        "url": "http://46.245.122.7:8080/hls/gnc/stream.m3u8",
+        "label": "سرورمناسب ایران۲",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/SAtdShq.png"
+  },
+  {
+    "id": "t2_movies",
+    "nameFa": "تیتو موویز",
+    "nameEn": "T2 Movies",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://main.ardanmi.com/live/EHFLbTEAxGkDeuJDfW2jaQ__/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/play/WtezoA6dIgVUFGyFHDRhGQ__/master.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/PJYTfHi.png"
+  },
+  {
+    "id": "voa_persian",
+    "nameFa": "وی او ای فارسی",
+    "nameEn": "VOA Persian",
+    "category": "اخبار",
+    "sources": [
+      {
+        "url": "https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/master.m3u8",
+        "label": "سرور2",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/TmqComb.png"
+  },
+  {
+    "id": "gem_kids",
+    "nameFa": "جم کیدز",
+    "nameEn": "Gem Kids",
+    "category": "شبکه های جم",
+    "sources": [
+      {
+        "url": "http://46.245.122.7:8080/hls/gmkid/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/gmkid/stream.m3u8",
+        "label": "سرور مناسب ایران ۲",
+        "region": "iran"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/play/IRGVFAp0yW4kDy1C8nvrJA__/master.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/gmkid/stream.m3u8",
+        "label": "سرورمناسب ایران1",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/ArkjaFk.png"
+  },
+  {
+    "id": "jahan_nama_tv",
+    "nameFa": "جهان نما تی‌وی",
+    "nameEn": "Jahan Nama TV",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "https://stream01.gaplication.com/hls/jahannamatvlive/index.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "tajikistan_sport",
+    "nameFa": "ورزش تاجیکستان",
+    "nameEn": "Tajikistan Sport",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "https://live.teleradiocom.tj/5/3m.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/8/88/Action24-logo-small.png"
+  },
+  {
+    "id": "radio_funplus",
+    "nameFa": "رادیو فان پلاس",
+    "nameEn": "Radio FunPlus",
+    "category": "رادیو - موزیک",
+    "sources": [
+      {
+        "url": "http://46.245.122.7:8000/live",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png"
+  },
+  {
+    "id": "pmc_royale",
+    "nameFa": "پی ام سی رویال",
+    "nameEn": "PMC Royale",
+    "category": "موزیک",
+    "sources": [
+      {
+        "url": "https://pmcrohls.wns.live/hls/stream.m3u8",
+        "label": "سرور1",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://ca.onetvapi.win:8443/pmcrohls.wns.live/hls/stream.m3u8?token=onetv202",
+        "label": "سرور 2",
+        "region": "iran"
+      },
+      {
+        "url": "https://piraxy.tamashaland.com/cors?url=https://pmcrohls.wns.live/hls/stream.m3u8",
+        "label": "سرور۳",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "pmc_select",
+    "nameFa": "پی ام سی سلکت",
+    "nameEn": "PMC Select",
+    "category": "رادیو - موزیک",
+    "sources": [
+      {
+        "url": "https://s5.radio.co/sf0a1af54c/listen",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/sJw1HtY.png"
+  },
+  {
+    "id": "pmc_planeta",
+    "nameFa": "پی ام سی پلانیتا",
+    "nameEn": "PMC Planeta",
+    "category": "رادیو - موزیک",
+    "sources": [
+      {
+        "url": "https://s5.radio.co/s42d095d44/listen",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "gem_kids_1",
+    "nameFa": "جم کیدز",
+    "nameEn": "Gem Kids",
+    "category": "کودک و نوجوان",
+    "sources": [
+      {
+        "url": "https://gemextra.tamashaland.com/live/xLKj1oNqBW3qM3Z5ETtb_g__/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/play/IRGVFAp0yW4kDy1C8nvrJA__/master.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/gmkid/stream.m3u8",
+        "label": "سرورمناسب ایران1",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/ArkjaFk.png"
+  },
+  {
+    "id": "classic_tv",
+    "nameFa": "کلاسیک تی وی",
+    "nameEn": "Classic TV",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://clshls.wns.live/hls/stream.m3u8",
+        "label": "سرور1",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://ca.onetvapi.win:8443/clshls.wns.live/hls/stream.m3u8?token=onetv202",
+        "label": "سرور 3",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://piraxy.tamashaland.com/cors?url=https://clshls.wns.live/hls/stream.m3u8",
+        "label": "سرور2",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/eBOzTMO.jpeg"
+  },
+  {
+    "id": "persiana_docs",
+    "nameFa": "پرشیانا داکس",
+    "nameEn": "Persiana Docs",
+    "category": "پرشیانا",
+    "sources": [
+      {
+        "url": "https://scihls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/pxFamLr.png"
+  },
+  {
+    "id": "aljazeera",
+    "nameFa": "الجزیره",
+    "nameEn": "Aljazeera",
+    "category": "عربی",
+    "sources": [
+      {
+        "url": "https://live-hls-web-aja.getaj.net/AJA/index.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://dtil.tmsimg.com/assets/s159135_ld_h15_aa.png?lock=720x540"
+  },
+  {
+    "id": "spongebob",
+    "nameFa": "باب اسفنجی",
+    "nameEn": "SpongeBob",
+    "category": "کودک و نوجوان",
+    "sources": [
+      {
+        "url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5ffc8c345822750007e167de/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&content_rating=ROKU_ADS_CONTENT_RATING",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/FxX8U5N.png"
+  },
+  {
+    "id": "persiana_setmix",
+    "nameFa": "پرشیانا ست میکس",
+    "nameEn": "Persiana Setmix",
+    "category": "پرشیانا",
+    "sources": [
+      {
+        "url": "https://setmixhls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "shabake_esfahan",
+    "nameFa": "شبکه اصفهان",
+    "nameEn": "Shabake Esfahan",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/esfahan/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/SVkDShV.png"
+  },
+  {
+    "id": "persiana_fight",
+    "nameFa": "پرشیانا فایت",
+    "nameEn": "Persiana Fight",
+    "category": "پرشیانا",
+    "sources": [
+      {
+        "url": "https://fighthls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "persiana_medical",
+    "nameFa": "پرشیانا مدیکال",
+    "nameEn": "Persiana Medical",
+    "category": "پرشیانا",
+    "sources": [
+      {
+        "url": "https://behnood-ai.behizaman0.workers.dev/?url=https://phd2hls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "radio_iran_international",
+    "nameFa": "رادیو ایران اینترنشنال",
+    "nameEn": "Radio Iran International",
+    "category": "رادیو - اخبار",
+    "sources": [
+      {
+        "url": "http://stream.radiojar.com/dfnrphnr5f0uv",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/55RpaF3.png"
+  },
+  {
+    "id": "gem_junior",
+    "nameFa": "جم جونیور",
+    "nameEn": "Gem Junior",
+    "category": "شبکه های جم",
+    "sources": [
+      {
+        "url": "http://46.245.122.7:8080/hls/gmjun/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/gmjun/stream.m3u8",
+        "label": "سرور مناسب ایران ۲",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/gmjun/stream.m3u8",
+        "label": "سرورمناسب ایران1",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/jK8yzj2.png"
+  },
+  {
+    "id": "persiana_korea",
+    "nameFa": "پرشیانا کره",
+    "nameEn": "Persiana Korea",
+    "category": "پرشیانا",
+    "sources": [
+      {
+        "url": "https://korhls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/si2ZnIA.png"
+  },
+  {
+    "id": "mbc_bollywood",
+    "nameFa": "ام بی سی بالیوود",
+    "nameEn": "MBC Bollywood",
+    "category": "عربی",
+    "sources": [
+      {
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/TTAGFHG.png"
+  },
+  {
+    "id": "persiana_series",
+    "nameFa": "پرشیانا سریس",
+    "nameEn": "Persiana Series",
+    "category": "پرشیانا",
+    "sources": [
+      {
+        "url": "https://onehls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "navahang",
+    "nameFa": "نواهنگ",
+    "nameEn": "Navahang",
+    "category": "موزیک",
+    "sources": [
+      {
+        "url": "https://hls.navahang.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/YteKXJy.png"
+  },
+  {
+    "id": "ocko",
+    "nameFa": "اوسکو",
+    "nameEn": "Ocko",
+    "category": "موزیک",
+    "sources": [
+      {
+        "url": "http://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/%C3%93%C4%8Dko_logo_2012.png/960px-%C3%93%C4%8Dko_logo_2012.png"
+  },
+  {
+    "id": "persiana",
+    "nameFa": "پرشیانا پلاس",
+    "nameEn": "Persiana +",
+    "category": "پرشیانا",
+    "sources": [
+      {
+        "url": "https://euhls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/X1Dv6st.png"
+  },
+  {
+    "id": "persiana_family",
+    "nameFa": "پرشیانا فمیلی",
+    "nameEn": "Persiana Family",
+    "category": "پرشیانا",
+    "sources": [
+      {
+        "url": "https://familyhls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/dErgBJJ.png"
+  },
+  {
+    "id": "gem_mifa",
+    "nameFa": "جم میفا",
+    "nameEn": "Gem Mifa",
+    "category": "شبکه های جم",
+    "sources": [
+      {
+        "url": "https://main.ardanmi.com/live/l8qJmmdcf9JTiXj7TrDzRQ__/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/play/VATN2W_a8D0tPoRh72INYw__/master.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/8FIAqR5.png"
+  },
+  {
+    "id": "persiana_nostalgia",
+    "nameFa": "پرشیانا نوستالژی",
+    "nameEn": "Persiana Nostalgia",
+    "category": "پرشیانا",
+    "sources": [
+      {
+        "url": "https://noshls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/SWO9CKA.png"
+  },
+  {
+    "id": "gem_comedy",
+    "nameFa": "جم کمدی",
+    "nameEn": "Gem Comedy",
+    "category": "شبکه های جم",
+    "sources": [
+      {
+        "url": "http://46.245.122.7:8080/hls/gmcm/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/gmcm/stream.m3u8",
+        "label": "سرور مناسب ایران ۱",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/gmcm/stream.m3u8",
+        "label": "سرور مناسب ایران ۲",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/FuscfJW.png"
+  },
+  {
+    "id": "persiana_comedy",
+    "nameFa": "پرشیانا کمدی",
+    "nameEn": "Persiana Comedy",
+    "category": "پرشیانا",
+    "sources": [
+      {
+        "url": "https://comedyhls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/DBZ3Pi5.png"
+  },
+  {
+    "id": "persiana_junior",
+    "nameFa": "پرشیانا جونیور",
+    "nameEn": "Persiana Junior",
+    "category": "پرشیانا",
+    "sources": [
+      {
+        "url": "https://junhls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/zeKHZYG.png"
+  },
+  {
+    "id": "persiana_reality",
+    "nameFa": "پرشیانا ریلیتی",
+    "nameEn": "Persiana Reality",
+    "category": "پرشیانا",
+    "sources": [
+      {
+        "url": "https://twohls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "shabake_2",
+    "nameFa": "شبکه دو",
+    "nameEn": "Shabake 2",
+    "category": "سراسری",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/tv2/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/Ev5JoBJ.png"
+  },
+  {
+    "id": "bein_sport_1",
+    "nameFa": "بین اسپرت ۱",
+    "nameEn": "Bein Sport 1",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "https://10g.vitarani.com/live/DuWplb6wGAwV0A_NhVTeDA__/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://cp11.adabmedia.com/hls2/bein1.m3u8",
+        "label": "سرور مناسب ایران ۱",
+        "region": "iran"
+      },
+      {
+        "url": "https://balance.footballii.ir/hls2/bein1.m3u8",
+        "label": "سرور مناسب ایران ۲",
+        "region": "iran"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/play/UXObxwwQypSJ6ldhTSwNaQ__/stream_1.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/Vtk2cGI.png"
+  },
+  {
+    "id": "bein_sport_2",
+    "nameFa": "بین اسپرت ۲",
+    "nameEn": "Bein Sport 2",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "https://10g.vitarani.com/live/BLp_GV2iM3M53_Mul6n9fg__/stream_0.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/play/X6IFwUpElZoGz8i4VrVz4A__/stream_1.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://cp11.adabmedia.com/hls2/bein2.m3u8",
+        "label": "سرورمناسب ایران",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/vUJZSvs.png"
+  },
+  {
+    "id": "bein_sport_3",
+    "nameFa": "بین اسپرت ۳",
+    "nameEn": "Bein Sport 3",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "https://10g.vitarani.com/live/6yndXb6aYOMeQsx_AirHDA__/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/play/9H_JyLVjGwsA4PrMBTIJXg__/master.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/UYSMao3.png"
+  },
+  {
+    "id": "ekran_kids",
+    "nameFa": "اکران کیدز",
+    "nameEn": "Ekran Kids",
+    "category": "کودک و نوجوان",
+    "sources": [
+      {
+        "url": "https://glserver1.tamashaland.com/live/cwtcOJuu1h_DM23ijpoUQA__/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "persiana_music",
+    "nameFa": "پرشیانا موزیک",
+    "nameEn": "Persiana Music",
+    "category": "پرشیانا",
+    "sources": [
+      {
+        "url": "https://musichls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/SHxxi5I.png"
+  },
+  {
+    "id": "4kurd",
+    "nameFa": "فور کورد",
+    "nameEn": "4Kurd",
+    "category": "پرشیانا",
+    "sources": [
+      {
+        "url": "https://4kuhls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://www.aparatchi.com/images/chanells-logo/4kurd.svg"
+  },
+  {
+    "id": "gem_film",
+    "nameFa": "جم فیلم",
+    "nameEn": "Gem Film",
+    "category": "شبکه های جم",
+    "sources": [
+      {
+        "url": "https://gems1.ardanmi.com/live/bX7J0dJHJ7_KLJTFHhCDLw__/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/play/1TWjBugim7IGzel59FpKuQ__/master.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/nrFz3LU.png"
+  },
+  {
+    "id": "shabake_varzesh",
+    "nameFa": "شبکه ورزش",
+    "nameEn": "Shabake Varzesh",
+    "category": "سراسری",
+    "sources": [
+      {
+        "url": "https://cp11.adabmedia.com/hls2/varzeshtest.m3u8",
+        "label": "سرورمناسب ایران۱",
+        "region": "iran"
+      },
+      {
+        "url": "https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8",
+        "label": "سرور تلوبیون",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://ayassport.776740.ir.cdn.ir/hls2/varzeshtest.m3u8",
+        "label": "سرورمناسب ایران۲",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png"
+  },
+  {
+    "id": "maah_tv",
+    "nameFa": "ماه تی وی",
+    "nameEn": "Maah TV",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "https://hls.maahtv.live/hls/stream.m3u8",
+        "label": "سرور2",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/FkyueH6.png"
+  },
+  {
+    "id": "a_tv",
+    "nameFa": "آ تی‌وی",
+    "nameEn": "A TV",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/2t4Y5FP.png"
+  },
+  {
+    "id": "radio_yar",
+    "nameFa": "رادیو یار",
+    "nameEn": "Radio Yar",
+    "category": "رادیو - موزیک",
+    "sources": [
+      {
+        "url": "http://192.34.153.102:8000/RadioYAR.mp3",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "247box",
+    "nameFa": "247 باکس",
+    "nameEn": "247Box",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://hls.247box.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/t5AUthL.png"
+  },
+  {
+    "id": "radio_faz",
+    "nameFa": "رادیو فاز",
+    "nameEn": "Radio Faz",
+    "category": "رادیو - موزیک",
+    "sources": [
+      {
+        "url": "http://www.radiofaaz.com:8000/radiofaaz",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "trt_1",
+    "nameFa": "تی ار تی 1",
+    "nameEn": "TRT 1",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://trt.daioncdn.net/trt-1/master.m3u8?app=web",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
+        "label": "سرور 1",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png"
+  },
+  {
+    "id": "arax_tv",
+    "nameFa": "آراکس تی‌وی",
+    "nameEn": "Arax TV",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://ca.onetvapi.win:8443/araxhls.wns.live/hls/stream.m3u8?token=onetv202",
+        "label": "سرور۲",
+        "region": "iran"
+      },
+      {
+        "url": "https://araxhls.wns.live/hls/stream.m3u8",
+        "label": "سرور۱",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "movie_time",
+    "nameFa": "مووی تایم",
+    "nameEn": "Movie Time",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://moviethls.wns.live/hls/stream.m3u8",
+        "label": "سرور 2",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://ca.onetvapi.win:8443/moviethls.wns.live/hls/stream.m3u8?token=onetv202",
+        "label": "سرور 1",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/1/1b/Movietime.svg/960px-Movietime.svg.png"
+  },
+  {
+    "id": "gem_fit",
+    "nameFa": "جم فیت",
+    "nameEn": "Gem Fit",
+    "category": "شبکه های جم",
+    "sources": [
+      {
+        "url": "http://46.245.122.7:8080/hls/gmfit/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/gmfit/stream.m3u8",
+        "label": "سرورمناسب ایران1",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/gmfit/stream.m3u8",
+        "label": "سرورمناسب ایران2",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/7FQxaII.png"
+  },
+  {
+    "id": "gem_onyx",
+    "nameFa": "جم اونیکس",
+    "nameEn": "Gem Onyx",
+    "category": "شبکه های جم",
+    "sources": [
+      {
+        "url": "https://serversecond.ardanmi.com/live/e6vPG2LUaKR40yKuC7HMag__/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/play/OV8xweQ1kTLdy7nBC_QHTg__/master.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/gXRIAw4.png"
+  },
+  {
+    "id": "novin_tv",
+    "nameFa": "نوین تی‌وی",
+    "nameEn": "Novin TV",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "https://stream.novin.live/hls/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://novin.live/logo.png"
+  },
+  {
+    "id": "afghanistan_international",
+    "nameFa": "افغانستان اینترنشنال",
+    "nameEn": "Afghanistan International",
+    "category": "اخبار",
+    "sources": [
+      {
+        "url": "https://hls.afintl.com/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/r8MmFRX.png"
+  },
+  {
+    "id": "eslah_tv",
+    "nameFa": "اصلاح تیوی",
+    "nameEn": "Eslah TV",
+    "category": "افغانستان",
+    "sources": [
+      {
+        "url": "https://eslahtvhls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/To7VnsA.png"
+  },
+  {
+    "id": "rudaw_tv_hd",
+    "nameFa": "رودو تی‌وی",
+    "nameEn": "Rudaw TV HD",
+    "category": "کوردی",
+    "sources": [
+      {
+        "url": "https://live.rudaw.net/hls/rudaw-tv/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/Zo3IWOn.png"
+  },
+  {
+    "id": "shabake_gilan",
+    "nameFa": "شبکه باران",
+    "nameEn": "Shabake Gilan",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/baran/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/b/b9/TV_Baran.svg/500px-TV_Baran.svg.png"
+  },
+  {
+    "id": "avang",
+    "nameFa": "آونگ",
+    "nameEn": "Avang",
+    "category": "موزیک",
+    "sources": [
+      {
+        "url": "https://hls.avang.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/3I1n7fO.png"
+  },
+  {
+    "id": "tapesh_tv",
+    "nameFa": "شبکه طپش",
+    "nameEn": "Tapesh TV",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "https://hls.tapeshtv.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/q0rCXDs.png"
+  },
+  {
+    "id": "baby_shark",
+    "nameFa": "بی‌بی شارک",
+    "nameEn": "Baby Shark",
+    "category": "کودک و نوجوان",
+    "sources": [
+      {
+        "url": "https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/SbBKr8L.png"
+  },
+  {
+    "id": "fashentv_4k",
+    "nameFa": "فشن تی‌وی",
+    "nameEn": "FashenTV 4K",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/5KlJk5n.png"
+  },
+  {
+    "id": "love_nature_hd",
+    "nameFa": "لاو نیچر",
+    "nameEn": "Love Nature HD",
+    "category": "مستند",
+    "sources": [
+      {
+        "url": "https://d2wh06mmk97552.cloudfront.net/playlist/bamusaAAA-bamus-lovenature-lg/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png"
+  },
+  {
+    "id": "gem_entertainment",
+    "nameFa": "جم اینترتیمنت",
+    "nameEn": "Gem Entertainment",
+    "category": "شبکه های جم",
+    "sources": [
+      {
+        "url": "http://46.245.122.7:8080/hls/gment/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://cp13.adabmedia.com/hls/gment/stream.m3u8",
+        "label": "سرور مناسب ایران ۲",
+        "region": "iran"
+      },
+      {
+        "url": "https://cp12.adabmedia.com/hls/gment/stream.m3u8",
+        "label": "سرورمناسب ایران1",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://www.gemgroup.tv/assets/images/channels/icon_8.png"
+  },
+  {
+    "id": "mbc_mood",
+    "nameFa": "ام بی سی مود",
+    "nameEn": "MBC Mood",
+    "category": "عربی",
+    "sources": [
+      {
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://gg.hls2.xyz/live/MBCMood/playlist.m3u8",
+        "label": "سرورخارج",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://shahid.mbc.net/mediaObject/c2b6a882-458b-446e-b0fe-f97f7992149a?height=auto&width=144&croppingPoint=&version=1&type=png"
+  },
+  {
+    "id": "cafe_bazi",
+    "nameFa": "کافه بازی",
+    "nameEn": "Cafe Bazi",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "https://www.fam.ir/live/hls/igap/nvod4.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "shabake_khozestan",
+    "nameFa": "شبکه خوزستان",
+    "nameEn": "Shabake Khozestan",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/khoozestan/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/9/9a/Ahwaz_TV.svg/960px-Ahwaz_TV.svg.png"
+  },
+  {
+    "id": "moonbug",
+    "nameFa": "مون باگ",
+    "nameEn": "Moonbug",
+    "category": "کودک و نوجوان",
+    "sources": [
+      {
+        "url": "https://moonbug-rokuus.amagi.tv/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.ibb.co/WzLwj3X/IMG-20230703-155036.jpg"
+  },
+  {
+    "id": "radio_shadi",
+    "nameFa": "رادیو شادی",
+    "nameEn": "Radio Shadi",
+    "category": "رادیو - موزیک",
+    "sources": [
+      {
+        "url": "http://ice9.securenetsystems.net/SHADI",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/b4IDBG7.png"
+  },
+  {
+    "id": "mbc",
+    "nameFa": "ام بی سی",
+    "nameEn": "MBC",
+    "category": "عربی",
+    "sources": [
+      {
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/IFrtQ38.jpeg"
+  },
+  {
+    "id": "mbc_2",
+    "nameFa": "ام بی سی 2",
+    "nameEn": "MBC 2",
+    "category": "عربی",
+    "sources": [
+      {
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-2/51db9d7fa48a27d051f1eecb68069151/index.mpd?decryption_key=e3ce77324a3d4fa2a913b26cc1976052:17774f82a3b9e33ea7a149596acbb20f",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/qPnolMM.png"
+  },
+  {
+    "id": "mbc_3",
+    "nameFa": "ام بی سی 3",
+    "nameEn": "MBC 3",
+    "category": "عربی",
+    "sources": [
+      {
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/apouTRP.png"
+  },
+  {
+    "id": "mbc_4",
+    "nameFa": "ام بی سی 4",
+    "nameEn": "MBC 4",
+    "category": "عربی",
+    "sources": [
+      {
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/lWJsrhk.png"
+  },
+  {
+    "id": "mbc_5",
+    "nameFa": "ام بی سی 5",
+    "nameEn": "MBC 5",
+    "category": "عربی",
+    "sources": [
+      {
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/WGjYmUv.png"
+  },
+  {
+    "id": "mbc_masr",
+    "nameFa": "ام بی سی مصر",
+    "nameEn": "MBC Masr",
+    "category": "عربی",
+    "sources": [
+      {
+        "url": "https://shd-gcp-live.lg.mncdn.com/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/o2elx0u.png"
+  },
+  {
+    "id": "mbc_masr_2",
+    "nameFa": "ام بی سی مصر 2",
+    "nameEn": "MBC Masr 2",
+    "category": "عربی",
+    "sources": [
+      {
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/KHo7Gtn.png"
+  },
+  {
+    "id": "neshat",
+    "nameFa": "رادیو نشاط",
+    "nameEn": "neshat",
+    "category": "رادیو - موزیک",
+    "sources": [
+      {
+        "url": "https://neshat2019.radioca.st/stream",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "toon_goggles",
+    "nameFa": "گوگولی تون",
+    "nameEn": "Toon Goggles",
+    "category": "کودک و نوجوان",
+    "sources": [
+      {
+        "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=37",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/JMnxswq.png"
+  },
+  {
+    "id": "mbc_iraq",
+    "nameFa": "ام بی سی عراق",
+    "nameEn": "MBC Iraq",
+    "category": "عربی",
+    "sources": [
+      {
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/D0LxiPE.png"
+  },
+  {
+    "id": "mbc_drama",
+    "nameFa": "ام بی سی دراما پلاس",
+    "nameEn": "MBC Drama+",
+    "category": "عربی",
+    "sources": [
+      {
+        "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/lxWdjXG.png"
+  },
+  {
+    "id": "radio_voice_of_america",
+    "nameFa": "رادیو صدای آمریکا",
+    "nameEn": "Radio Voice of America",
+    "category": "رادیو - اخبار",
+    "sources": [
+      {
+        "url": "https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png/500px-Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png"
+  },
+  {
+    "id": "khane_film",
+    "nameFa": "خانه فیلم",
+    "nameEn": "Khane Film",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://serversecond.ardanmi.com/live/IOw3njiTS4OPDsbICKaoiw__/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/play/Ohq_GnWxn97GLy1ta5bH6g__/master.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "shabake_namayesh",
+    "nameFa": "شبکه نمایش",
+    "nameEn": "Shabake Namayesh",
+    "category": "سراسری",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/namayesh/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Namayesh_TV_logo.svg/960px-Namayesh_TV_logo.svg.png"
+  },
+  {
+    "id": "setareh_tv",
+    "nameFa": "ستاره تی‌وی",
+    "nameEn": "Setareh TV",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "https://setarehhls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://rirtv.tamashaland.com/live/XRo7X7OWhzruxFA9rZIaKQ__/master.m3u8",
+        "label": "سرور مناسب ایران",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "film1",
+    "nameFa": "فیلم۱",
+    "nameEn": "Film1",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://amc-scaresbyshudder-1-us.plex.wurl.tv/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/OBYuY3S.png"
+  },
+  {
+    "id": "kanal_jadid",
+    "nameFa": "کانال جدید",
+    "nameEn": "Kanal Jadid",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://kjhls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/7oGGgfD.png"
+  },
+  {
+    "id": "afn_tv",
+    "nameFa": "ای اف ان تی‌وی",
+    "nameEn": "AFN TV",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/pux6WN8.png"
+  },
+  {
+    "id": "radio_farda",
+    "nameFa": "رادیو فردا",
+    "nameEn": "Radio Farda",
+    "category": "رادیو - اخبار",
+    "sources": [
+      {
+        "url": "https://n02.radiojar.com/cp13r2cpn3quv?rj-ttl=5&rj-tok=AAABdKGZL8EA6kz0Ko9AZ00Nkg",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/t3MpSaP.png"
+  },
+  {
+    "id": "shabake_1",
+    "nameFa": "شبکه یک",
+    "nameEn": "Shabake 1",
+    "category": "سراسری",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/tv1/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/IRIBTV1.svg/960px-IRIBTV1.svg.png"
+  },
+  {
+    "id": "shabake_khabar_2",
+    "nameFa": "شبکه خبر 2",
+    "nameEn": "Shabake Khabar 2",
+    "category": "سراسری",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/irinn2/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/8tzsC9h.png"
+  },
+  {
+    "id": "shabake_oromiye",
+    "nameFa": "شبکه آذربایجان غربی",
+    "nameEn": "Shabake Oromiye",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/2/21/Urmia_TV.svg/960px-Urmia_TV.svg.png"
+  },
+  {
+    "id": "gulli",
+    "nameFa": "گولی",
+    "nameEn": "Gulli",
+    "category": "کودک و نوجوان",
+    "sources": [
+      {
+        "url": "http://99.27.51.147:8080/Gulli/index.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "http://41.205.77.102/GULLI/index.m3u8",
+        "label": "سرور 1",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/kqYssbW.png"
+  },
+  {
+    "id": "gulli_girl",
+    "nameFa": "شبکه گولی دخترانه",
+    "nameEn": "Gulli Girl",
+    "category": "کودک و نوجوان",
+    "sources": [
+      {
+        "url": "https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/lbViDuC.png"
+  },
+  {
+    "id": "al_arabiya",
+    "nameFa": "العربیه",
+    "nameEn": "Al Arabiya",
+    "category": "عربی",
+    "sources": [
+      {
+        "url": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/NXFkYFj.png"
+  },
+  {
+    "id": "shabake_hamon",
+    "nameFa": "شبکه هامون",
+    "nameEn": "Shabake Hamon",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/hamoon/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/b/bc/Zahedan_Hamoon.png"
+  },
+  {
+    "id": "dunya_naw_tv",
+    "nameFa": "دنیای نو",
+    "nameEn": "Dunya Naw TV",
+    "category": "افغانستان",
+    "sources": [
+      {
+        "url": "https://dunyanhls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.ibb.co/nQkLgyn/dunya-naw-tv.png"
+  },
+  {
+    "id": "cafe_film",
+    "nameFa": "کافه فیلم",
+    "nameEn": "Cafe Film",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://piraxy.tamashaland.com/cors?url=https://cafefhls.wns.live/hls/stream.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://cafefhls.wns.live/hls/stream.m3u8",
+        "label": "سرور 1",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "travel_xp",
+    "nameFa": "تراول اکس‌پی",
+    "nameEn": "Travel XP",
+    "category": "مستند",
+    "sources": [
+      {
+        "url": "https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/HUWEnc5.png"
+  },
+  {
+    "id": "tin_tv",
+    "nameFa": "تین تی‌وی",
+    "nameEn": "Tin TV",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "https://bozztv.com/1gbw5/tintv/tintv/playlist.m3u8",
+        "label": "سرورخارج",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/hMqGs94.png"
+  },
+  {
+    "id": "al_kawthar",
+    "nameFa": "الکوثر",
+    "nameEn": "Al kawthar",
+    "category": "برون مرزی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/kawthar/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/x4zUmY1.png"
+  },
+  {
+    "id": "shabake_khorasan",
+    "nameFa": "شبکه خراسان رضوی",
+    "nameEn": "Shabake khorasan",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/khorasanrazavi/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/b/bd/%D9%84%D9%88%DA%AF%D9%88_%D8%B4%D8%A8%DA%A9%D9%87_%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86_%D8%B1%D8%B6%D9%88%DB%8C.png"
+  },
+  {
+    "id": "outdoor_channel",
+    "nameFa": "کانال فضای باز",
+    "nameEn": "Outdoor Channel",
+    "category": "مستند",
+    "sources": [
+      {
+        "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00718-outdoorchannela-outdoortvnz-samsungnz/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/Kh4MWaY.png"
+  },
+  {
+    "id": "net_tv",
+    "nameFa": "نت تی‌وی",
+    "nameEn": "Net TV",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://ca.onetvapi.win:8443/nethls.wns.live/hls/stream.m3u8?token=onetv202",
+        "label": "سرور۲",
+        "region": "iran"
+      },
+      {
+        "url": "https://nethls.wns.live/hls/stream.m3u8",
+        "label": "سرور ۱",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/7SEecxv.png"
+  },
+  {
+    "id": "shabake_sabalan",
+    "nameFa": "شبکه سبلان",
+    "nameEn": "Shabake Sabalan",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/sabalan/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/f/f2/Ardabil_SABALAN.png"
+  },
+  {
+    "id": "high_vision_tv",
+    "nameFa": "های ویژن تی‌وی",
+    "nameEn": "High Vision TV",
+    "category": "موزیک",
+    "sources": [
+      {
+        "url": "https://streamer1.connectto.com/HIGHVISION_WEB_1205/tracks-v1a1/mono.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/zhCgoru.png"
+  },
+  {
+    "id": "shabake_kordestan",
+    "nameFa": "شبکه کردستان",
+    "nameEn": "Shabake Kordestan",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/kordestan/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/2/2c/Sanandaj_KORDESTAN.svg/960px-Sanandaj_KORDESTAN.svg.png"
+  },
+  {
+    "id": "radio_farda_1",
+    "nameFa": "رادیو فردا",
+    "nameEn": "Radio Farda",
+    "category": "اخبار",
+    "sources": [
+      {
+        "url": "https://rferl-ingest.akamaized.net/hls/live/2121768/tvmc01/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/t3MpSaP.png"
+  },
+  {
+    "id": "shabake_mazandaran",
+    "nameFa": "شبکه تبرستان",
+    "nameEn": "Shabake Mazandaran",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/tabarestan/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/IRIB_Mazandaran_Last_Orange_Logo.png/960px-IRIB_Mazandaran_Last_Orange_Logo.png"
+  },
+  {
+    "id": "persiana_turkiye",
+    "nameFa": "پرشیانا ترکیه",
+    "nameEn": "Persiana Turkiye",
+    "category": "پرشیانا",
+    "sources": [
+      {
+        "url": "https://turkhls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "drone_tv",
+    "nameFa": "درون تی‌وی",
+    "nameEn": "Drone Tv",
+    "category": "مستند",
+    "sources": [
+      {
+        "url": "https://c5c391eb5d6c43019e76edc4ea5c726b.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/LocalNow_DroneTV/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/c2qSWTH.png"
+  },
+  {
+    "id": "go2_travel",
+    "nameFa": "گوتو تراول",
+    "nameEn": "Go2 Travel",
+    "category": "مستند",
+    "sources": [
+      {
+        "url": "https://go2thls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXOXOD_HyYqXWUcHbDcNdwuYtdJmw9_gMaoS4q6xJ80Ss7VhYx6Bx1h6FsbbhUoDncekY&usqp=CAU"
+  },
+  {
+    "id": "komala_tv",
+    "nameFa": "کومالا تیوی",
+    "nameEn": "Komala TV",
+    "category": "کوردی",
+    "sources": [
+      {
+        "url": "https://komhls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/D6KBLB8.png"
+  },
+  {
+    "id": "shabake_lorestan",
+    "nameFa": "شبکه افلاک - لرستان",
+    "nameEn": "Shabake Lorestan",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/aflak/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/LkLCHpf.png"
+  },
+  {
+    "id": "tv_2",
+    "nameFa": "تی‌وی ۲",
+    "nameEn": "TV 2",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://teve2.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://www.tricolor.ru/frontend-2023/img/svg/logo.svg"
+  },
+  {
+    "id": "4kurd_1",
+    "nameFa": "فورکورد",
+    "nameEn": "4Kurd",
+    "category": "کوردی",
+    "sources": [
+      {
+        "url": "https://4kuhls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://www.aparatchi.com/images/chanells-logo/4kurd.svg"
+  },
+  {
+    "id": "euro_d",
+    "nameFa": "یورو دی",
+    "nameEn": "Euro D",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/x9kHsXo.png"
+  },
+  {
+    "id": "shabake_fars",
+    "nameFa": "شبکه فارس",
+    "nameEn": "Shabake Fars",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/fars/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/7/7b/Iribfars.png"
+  },
+  {
+    "id": "amc",
+    "nameFa": "ای‌ام‌سی",
+    "nameEn": "AMC",
+    "category": "موزیک",
+    "sources": [
+      {
+        "url": "https://amchls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://yt3.googleusercontent.com/Y2IRtAvvD_XR5pHphr1NmomnO314b6DremGbfjM2xN8Sxzu49UPR-n4Pjjn0w-c17JjfXdz7Sg=s160-c-k-c0x00ffffff-no-rj"
+  },
+  {
+    "id": "360_tv",
+    "nameFa": "تی‌وی 360",
+    "nameEn": "360 TV",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://turkmedya-live.ercdn.net/tv360/tv360.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/4V3NJBk.png"
+  },
+  {
+    "id": "omid_iran",
+    "nameFa": "امید ایران",
+    "nameEn": "Omid Iran",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "https://oitnhls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/CeMf68L.png"
+  },
+  {
+    "id": "rotana_music",
+    "nameFa": "روتانا موزیک",
+    "nameEn": "Rotana Music",
+    "category": "موزیک",
+    "sources": [
+      {
+        "url": "https://cdn1.iptvcdn.tv/mcnc/ROTANA_MUSIC/playlist.m3u8?&token=demo",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/2zFQbQi.png"
+  },
+  {
+    "id": "persiana_junior_1",
+    "nameFa": "پرشیانا جونیور",
+    "nameEn": "Persiana Junior",
+    "category": "کودک و نوجوان",
+    "sources": [
+      {
+        "url": "https://junhls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/zeKHZYG.png"
+  },
+  {
+    "id": "shabake_abadan",
+    "nameFa": "شبکه آبادان",
+    "nameEn": "Shabake Abadan",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/abadan/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/3/39/Abadan_tv.png"
+  },
+  {
+    "id": "shabake_ilam",
+    "nameFa": "شبکه ایلام",
+    "nameEn": "Shabake ilam",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/ilam/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Ilam_TV.png/960px-Ilam_TV.png"
+  },
+  {
+    "id": "shabake_nasim",
+    "nameFa": "شبکه نسیم",
+    "nameEn": "Shabake Nasim",
+    "category": "سراسری",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/nasim/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Nasim_TV_logo.svg/960px-Nasim_TV_logo.svg.png"
+  },
+  {
+    "id": "shabake_imam_hosein",
+    "nameFa": "شبکه امام حسین(ع) 1",
+    "nameEn": "Shabake imam hosein",
+    "category": "مذهبی",
+    "sources": [
+      {
+        "url": "https://fa.imamhusseintv.com/live/ih1.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/SVkDShV.png"
+  },
+  {
+    "id": "pars_tv",
+    "nameFa": "پارس تی‌وی",
+    "nameEn": "Pars TV",
+    "category": "اخبار",
+    "sources": [
+      {
+        "url": "https://parshls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/RQ5DzEE.png"
+  },
+  {
+    "id": "shabake_keraman",
+    "nameFa": "شبکه کرمان",
+    "nameEn": "Shabake Keraman",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/kerman/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Kerman_irib_logo_%28blue_version%29.png/960px-Kerman_irib_logo_%28blue_version%29.png"
+  },
+  {
+    "id": "cartoon_network",
+    "nameFa": "شبکه کارتون",
+    "nameEn": "Cartoon Network",
+    "category": "کودک و نوجوان",
+    "sources": [
+      {
+        "url": "http://akariko.netgenx.site/stream/jp/cartoon_network/stream-output.m3u8?mode=hls",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/Jzsu0u3.png"
+  },
+  {
+    "id": "mecca",
+    "nameFa": "پخش زنده‌ی مکه مکرمه",
+    "nameEn": "Mecca",
+    "category": "مذهبی",
+    "sources": [
+      {
+        "url": "http://m.live.net.sa:1935/live/quran/oui9mobi.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "cnn",
+    "nameFa": "سی ان ان",
+    "nameEn": "CNN",
+    "category": "اخبار",
+    "sources": [
+      {
+        "url": "https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://p2.usnlive.com/stream/cnn.m3u8",
+        "label": "سرور 1",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png"
+  },
+  {
+    "id": "karbala",
+    "nameFa": "کربلا 1",
+    "nameEn": "Karbala",
+    "category": "مذهبی",
+    "sources": [
+      {
+        "url": "https://cdna.telewebion.ir/irinn2/episode/0xd9fb898/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/jPykyMf.png"
+  },
+  {
+    "id": "zoo_moo",
+    "nameFa": "زوو موو",
+    "nameEn": "Zoo Moo",
+    "category": "کودک و نوجوان",
+    "sources": [
+      {
+        "url": "https://zoomoo-samsungau.amagi.tv/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/ciTJrnl.png"
+  },
+  {
+    "id": "irib_uhd",
+    "nameFa": "فراتر 4k",
+    "nameEn": "IRIB UHD",
+    "category": "سراسری",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/faratar/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/IRIB_FARATAR_UHD.png/960px-IRIB_FARATAR_UHD.png"
+  },
+  {
+    "id": "orange_tv",
+    "nameFa": "اورنج تی‌وی",
+    "nameEn": "Orange TV",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://orangehls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/4EQIm6x.png"
+  },
+  {
+    "id": "shabake_horomozgan",
+    "nameFa": "شبکه خلیج فارس",
+    "nameEn": "Shabake horomozgan",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/khalijefars/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/7/7c/Bandar_KHALI_J_e_FARS_TV.svg/960px-Bandar_KHALI_J_e_FARS_TV.svg.png"
+  },
+  {
+    "id": "shabake_poya",
+    "nameFa": "شبکه پویا",
+    "nameEn": "Shabake Poya",
+    "category": "سراسری",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/pooya/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/5/5a/POOYA_tv_2.png"
+  },
+  {
+    "id": "kurdistan_24",
+    "nameFa": "کوردستان ۲۴",
+    "nameEn": "Kurdistan 24",
+    "category": "کوردی",
+    "sources": [
+      {
+        "url": "https://d1x82nydcxndze.cloudfront.net/live/index.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/9QWs2ms.png"
+  },
+  {
+    "id": "shabake_qazvin",
+    "nameFa": "شبکه قزوين",
+    "nameEn": "Shabake qazvin",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/qazvin/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/QazvinTV.svg/960px-QazvinTV.svg.png"
+  },
+  {
+    "id": "shabake_omid",
+    "nameFa": "شبکه اميد",
+    "nameEn": "Shabake omid",
+    "category": "سراسری",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/omid/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/SVkDShV.png"
+  },
+  {
+    "id": "mifa_music",
+    "nameFa": "میفا موزیک",
+    "nameEn": "Mifa Music",
+    "category": "موزیک",
+    "sources": [
+      {
+        "url": "https://main.ardanmi.com/live/l8qJmmdcf9JTiXj7TrDzRQ__/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/play/VATN2W_a8D0tPoRh72INYw__/master.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/06zuf64.png"
+  },
+  {
+    "id": "shabake_boushehr",
+    "nameFa": "شبکه بوشهر",
+    "nameEn": "Shabake boushehr",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/bushehr/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/9/94/Bushehr_TV.svg/500px-Bushehr_TV.svg.png"
+  },
+  {
+    "id": "dora",
+    "nameFa": "دورا",
+    "nameEn": "Dora",
+    "category": "کودک و نوجوان",
+    "sources": [
+      {
+        "url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f8ecb9524419b0007365a1c/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&content_rating=ROKU_ADS_CONTENT_RATING",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/zJuSbmU.png"
+  },
+  {
+    "id": "radio_hamrah",
+    "nameFa": "رادیو همراه",
+    "nameEn": "radio hamrah",
+    "category": "رادیو - موزیک",
+    "sources": [
+      {
+        "url": "http://66.165.236.130/RadioHamrahMP3",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "shabake_mahabad",
+    "nameFa": "شبکه مهاباد",
+    "nameEn": "Shabake mahabad",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/mahabad/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/c/cb/Mahabad_tv.png"
+  },
+  {
+    "id": "trt_cocuk",
+    "nameFa": "تی ار تی کودک",
+    "nameEn": "TRT Cocuk",
+    "category": "کودک و نوجوان",
+    "sources": [
+      {
+        "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png"
+  },
+  {
+    "id": "datis_tv",
+    "nameFa": "داتیس تیوی",
+    "nameEn": "Datis TV",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://dathls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "24_tv",
+    "nameFa": "تی‌وی ۲۴",
+    "nameEn": "24 TV",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://turkmedya-live.ercdn.net/tv24/tv24.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/HerCP0u.png"
+  },
+  {
+    "id": "shabake_jahanbin",
+    "nameFa": "شبکه جهان بین",
+    "nameEn": "Shabake jahanbin",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/jahanbin/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/4/4a/Shahrekord_Jahanbin.svg/960px-Shahrekord_Jahanbin.svg.png"
+  },
+  {
+    "id": "shabake_kermanshah",
+    "nameFa": "شبکه زاگرس",
+    "nameEn": "Shabake kermanshah",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/zagros/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/e/e4/Kermanshah_Zaghros.svg/960px-Kermanshah_Zaghros.svg.png"
+  },
+  {
+    "id": "shabake_mostanad",
+    "nameFa": "شبکه مستند",
+    "nameEn": "Shabake Mostanad",
+    "category": "سراسری",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/mostanad/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/SVkDShV.png"
+  },
+  {
+    "id": "trt_arabia",
+    "nameFa": "تی ار تی عربی",
+    "nameEn": "TRT Arabia",
+    "category": "عربی",
+    "sources": [
+      {
+        "url": "https://tv-trtarabi.medya.trt.com.tr/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/dEfI2M9.png"
+  },
+  {
+    "id": "shabake_yazd",
+    "nameFa": "شبکه تابان - یزد",
+    "nameEn": "Shabake Yazd",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/taban/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/SVkDShV.png"
+  },
+  {
+    "id": "shabake_kish",
+    "nameFa": "شبکه کیش",
+    "nameEn": "Shabake kish",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/kish/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/1/14/Kish_tv.svg/960px-Kish_tv.svg.png"
+  },
+  {
+    "id": "gem_life",
+    "nameFa": "جم لایف",
+    "nameEn": "Gem Life",
+    "category": "شبکه های جم",
+    "sources": [
+      {
+        "url": "https://gems1.ardanmi.com/live/iVwhrn0Gm_bkmmzrIT1hpw__/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/gI8qePa.png"
+  },
+  {
+    "id": "shabake_albourz",
+    "nameFa": "شبکه البرز",
+    "nameEn": "Shabake albourz",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/alborz/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Alborz_TV_logo.svg/960px-Alborz_TV_logo.svg.png"
+  },
+  {
+    "id": "makkah_tv",
+    "nameFa": "شبکه مکه",
+    "nameEn": "Makkah TV",
+    "category": "مذهبی",
+    "sources": [
+      {
+        "url": "https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.ibb.co/r2k71w5N/download.png"
+  },
+  {
+    "id": "bloomberg",
+    "nameFa": "بلومبرگ",
+    "nameEn": "Bloomberg",
+    "category": "اخبار",
+    "sources": [
+      {
+        "url": "https://liveproduseast.global.ssl.fastly.net/us/index.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/OuogLHx.png"
+  },
+  {
+    "id": "kurdistan_tv",
+    "nameFa": "کوردستان تی‌وی",
+    "nameEn": "Kurdistan TV",
+    "category": "کوردی",
+    "sources": [
+      {
+        "url": "http://84.244.187.150:1935/live/smil:myStream.smil/chunklist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/mjQptpc.png"
+  },
+  {
+    "id": "ch_218",
+    "nameFa": "Red bull TV",
+    "nameEn": "رد بول تی وی",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.postimg.cc/8c78JM28/image.png"
+  },
+  {
+    "id": "shabake_atrak",
+    "nameFa": "شبکه اترک",
+    "nameEn": "Shabake atrak",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/atrak/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/2/28/Bojnourd_ATRAK_TV.svg/960px-Bojnourd_ATRAK_TV.svg.png"
+  },
+  {
+    "id": "afra_film",
+    "nameFa": "افرا فیلم",
+    "nameEn": "Afra Film",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://piraxy.tamashaland.com/cors?url=https://afrafhls.wns.live/hls/stream.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://afrafhls.wns.live/hls/stream.m3u8",
+        "label": "سرور1",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/DGKCqWC.png"
+  },
+  {
+    "id": "shabake_golestan",
+    "nameFa": "شبکه سبز - گلستان",
+    "nameEn": "Shabake golestan",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/sabz/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Logo_Golestan.png/960px-Logo_Golestan.png"
+  },
+  {
+    "id": "trt_turk",
+    "nameFa": "تی ار تی ترک",
+    "nameEn": "TRT TURK",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://tv-trtturk.medya.trt.com.tr/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/TRT_T%C3%BCrk_logo.svg/960px-TRT_T%C3%BCrk_logo.svg.png"
+  },
+  {
+    "id": "ch_223",
+    "nameFa": "شبکه مثبت پویا",
+    "nameEn": "شبکه مثبت پویا",
+    "category": "اختصاصی تلوبیون",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/javaneh/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/SVkDShV.png"
+  },
+  {
+    "id": "eshragh",
+    "nameFa": "شبکه اشراق",
+    "nameEn": "eshragh",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/eshragh/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3AM7W8mE877olzjDXmTN_Sxn_cmR_WAlDKPmE62G8E3cJPJwKdRnIa42quYie9z71Lwo&usqp=CAU"
+  },
+  {
+    "id": "1",
+    "nameFa": "تلوبیون ورزشی 1",
+    "nameEn": "تلوبیون ورزشی 1",
+    "category": "اختصاصی تلوبیون",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/sport1/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://ncdn.telewebion.ir/twsport/live/playlist.m3u8",
+        "label": "سرور2",
+        "region": "worldwide"
+      },
+      {
+        "url": "http://46.245.122.6:8080/hls2/stream01.m3u8",
+        "label": "سرورمناسب ایران",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://www.tricolor.ru/frontend-2023/img/svg/logo.svg"
+  },
+  {
+    "id": "lenz_film",
+    "nameFa": "لنز فیلم",
+    "nameEn": "Lenz Film",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "http://92.42.50.29/PLTV/88888888/224/3221227021/index.m3u8?rrsip=92.42.50.29&zoneoffset=0&devkbps=400-3500&servicetype=1&icpid=&limitflux=-1&limitdur=-1&tenantId=9802&accountinfo=bNy57Qk6JxZa3450VeYFsdIA%2BI71%2Bz3lmCvqmf8iXbujU2BL5ZeFmhKL6%2B1Xc%2B%2BCoiAdaTAdmKM5kMwPdgApCD4O0ten7ZsH4ZlSNVsiZasQgOs9J%2B7VOZJUmyjWNhn%2BX%2FLL5ZHOmK3UJ1p0hFOI6W%2BmeujuSCZAOJexh8JU7a8QbOO32j94kDxHrBe7EpwI%3A20241228100605%3AUTC%2C1003010832%2C77.81.151.194%2C20241228100605%2Curn%3AHuawei%3AliveTV%3AXTV353303884%2C1003010832%2C-1%2C0%2C1%2C%2C%2C2%2C%2C%2C%2C2%2C1504717%2C0%2C1506538%2Cdf3e0a03-b3b1-4315-8f6f-3df9b9fdd8c1%2C%2C%2C1%2C1%2C370195813%2CEND&GuardEncType=2&it=H4sIAAAAAAAAADWOTYvCMBiE_02OIUmN1kNOyoIgVbDrVabJ22wxbTSpgv9-rR-HuczMM8yYYGmzNk7MSUNANKRnhLJZ6FZqV7R2KayjhmW6VtEoZhFCN_gqugk7HlYnKbhSkisxidXT4E-AN-LVrW59Q8noL3igdO8sGZdbfkfm8D6Rx9jFge8DHr8pfCqM6s85uSh0USqtyrmcsXFya-TzM2F_yKvYX5DIbaN_AaZFyMQusGd4qtCTGW4hvLldcs83_2VSzq32AAAA",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/sJw1HtY.png"
+  },
+  {
+    "id": "trt_arabi",
+    "nameFa": "TRT Arabi",
+    "nameEn": "TRT Arabi",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://tv-trtarabi.medya.trt.com.tr/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/dEfI2M9.png"
+  },
+  {
+    "id": "sky_news_arabia",
+    "nameFa": "اسکای نیوز عربی",
+    "nameEn": "Sky News Arabia",
+    "category": "عربی",
+    "sources": [
+      {
+        "url": "https://stream.skynewsarabia.com/hls/sna_720.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/SvjU4h6.png"
+  },
+  {
+    "id": "kohkiloye",
+    "nameFa": "شبکه دنا",
+    "nameEn": "kohkiloye",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/dena/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/1/1c/Yasuj_DENA.svg/960px-Yasuj_DENA.svg.png"
+  },
+  {
+    "id": "marekazi",
+    "nameFa": "شبکه آفتاب",
+    "nameEn": "marekazi",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/aftab/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/6/6e/Arak_AFTAB.svg/960px-Arak_AFTAB.svg.png"
+  },
+  {
+    "id": "abc_news",
+    "nameFa": "ای‌بی‌سی نیوز",
+    "nameEn": "ABC News",
+    "category": "اخبار",
+    "sources": [
+      {
+        "url": "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ABC_News.png"
+  },
+  {
+    "id": "ch_232",
+    "nameFa": "رادیو ران",
+    "nameEn": "رادیو ران",
+    "category": "رادیو - موزیک",
+    "sources": [
+      {
+        "url": "http://185.80.220.12:8047/live",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ]
+  },
+  {
+    "id": "home",
+    "nameFa": "Home +",
+    "nameEn": "Home +",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "https://homeplushls.wns.live/hls/stream.m3u8",
+        "label": "سرور1",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://ca.onetvapi.win:8443/homeplushls.wns.live/hls/stream.m3u8?token=onetv202",
+        "label": "سرور2",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/qAFR1Cr.png"
+  },
+  {
+    "id": "7",
+    "nameFa": "Sat7 Pars",
+    "nameEn": "ست 7 پارس",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://sat7phls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/VTLQeul.png"
+  },
+  {
+    "id": "bahrain_sports_2",
+    "nameFa": "بحرین اسپورت ۲",
+    "nameEn": "Bahrain Sports 2",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/ZkuZmIo.png"
+  },
+  {
+    "id": "cafe_trade",
+    "nameFa": "کافه ترید",
+    "nameEn": "Cafe Trade",
+    "category": "اخبار",
+    "sources": [
+      {
+        "url": "https://cafetradehls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.ibb.co/GW4cMfc/cafe-trade-tv.png"
+  },
+  {
+    "id": "turkmen_sport",
+    "nameFa": "ترکمن اسپرت",
+    "nameEn": "Turkmen Sport",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "https://alpha.tv.online.tm/hls/ch004.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/n6vITLu.png"
+  },
+  {
+    "id": "khavaran",
+    "nameFa": "شبکه خاوران",
+    "nameEn": "khavaran",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/khavaran/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/8/86/KHAVARAN_tv.png"
+  },
+  {
+    "id": "trt_kurdi",
+    "nameFa": "تی‌آر‌تی کوردی",
+    "nameEn": "TRT KURDI",
+    "category": "کوردی",
+    "sources": [
+      {
+        "url": "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/960px-TRT_Kurd%C3%AE_logo.svg.png"
+  },
+  {
+    "id": "trt_world",
+    "nameFa": "TRT World",
+    "nameEn": "TRT World",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png"
+  },
+  {
+    "id": "ch_241",
+    "nameFa": "رادیو شمرون",
+    "nameEn": "رادیو شمرون",
+    "category": "رادیو - موزیک",
+    "sources": [
+      {
+        "url": "http://usa7.fastcast4u.com:5919/;",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ]
+  },
+  {
+    "id": "afarin_kids",
+    "nameFa": "Afarin Kids",
+    "nameEn": "Afarin Kids",
+    "category": "کوردی",
+    "sources": [
+      {
+        "url": "http://afarinTV.flashmediacast.com:1935/afarinTV/livestream/chunklist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://gg.hls2.xyz/live/Afarin%20Kids%20TV/playlist.m3u8",
+        "label": "سرورخارج",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/6MnXD7g.png"
+  },
+  {
+    "id": "hamedan",
+    "nameFa": "شبکه سینا - همدان",
+    "nameEn": "hamedan",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/sina/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/IRIB_Hamadan_tv.svg/960px-IRIB_Hamadan_tv.svg.png"
+  },
+  {
+    "id": "t_rkmenistan_sport",
+    "nameFa": "ترکمنستان اسپورت",
+    "nameEn": "Türkmenistan Sport",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "http://217.174.225.146/hls/ch004_720/index.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/n6vITLu.png"
+  },
+  {
+    "id": "gem_pixel",
+    "nameFa": "جم پیکسل",
+    "nameEn": "GEM Pixel",
+    "category": "شبکه های جم",
+    "sources": [
+      {
+        "url": "https://northtelecom.b-cdn.net/GEMPIXEL.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.ibb.co/Q3tkbPrn/icon-27.png"
+  },
+  {
+    "id": "shabake_semnan",
+    "nameFa": "شبکه سمنان",
+    "nameEn": "Shabake Semnan",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/semnan/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/3/35/Semnan_TV.png"
+  },
+  {
+    "id": "trt_cocuk_1",
+    "nameFa": "TRT COCUK",
+    "nameEn": "TRT COCUK",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png"
+  },
+  {
+    "id": "kurdsat_news_tv",
+    "nameFa": "KurdSat News TV",
+    "nameEn": "KurdSat News TV",
+    "category": "کوردی",
+    "sources": [
+      {
+        "url": "https://kurdsat-news.akamaized.net/hls/kurdsat-news.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/F3XRwkt.png"
+  },
+  {
+    "id": "qom",
+    "nameFa": "شبکه نور",
+    "nameEn": "qom",
+    "category": "استانی",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/noor/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/DlKgIuQ.png"
+  },
+  {
+    "id": "shabake_2_1",
+    "nameFa": "شبکه چهار",
+    "nameEn": "Shabake 2",
+    "category": "سراسری",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/tv4/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://ry7wpjhjwylg7u7.vxdgroup-84jzo19.xyz/logos_4RBUvIk6iXEOn3vNbd3j5PCw3T06yk0G/tv4rukino.png"
+  },
+  {
+    "id": "dw_ar",
+    "nameFa": "دی دبلیو عربی",
+    "nameEn": "DW [ar]",
+    "category": "اخبار",
+    "sources": [
+      {
+        "url": "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://papaji.freetvindia.com/media/channels/anandvari.png"
+  },
+  {
+    "id": "ch_252",
+    "nameFa": "شبکه جام",
+    "nameEn": "شبکه جام",
+    "category": "اختصاصی تلوبیون",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/jam/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.ibb.co/WpjKp2z4/jam.png"
+  },
+  {
+    "id": "ch_253",
+    "nameFa": "شبکه کایران",
+    "nameEn": "شبکه کایران",
+    "category": "رادیو - موزیک",
+    "sources": [
+      {
+        "url": "http://23.227.170.147/KIRN",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Kerman_irib_logo_%28blue_version%29.png/960px-Kerman_irib_logo_%28blue_version%29.png"
+  },
+  {
+    "id": "ch_254",
+    "nameFa": "رادیو فرانسه",
+    "nameEn": "رادیو فرانسه",
+    "category": "رادیو - اخبار",
+    "sources": [
+      {
+        "url": "http://icepe3.infomaniak.ch/rfienpersan-64k.mp3",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ]
+  },
+  {
+    "id": "trt_haber",
+    "nameFa": "TRT Haber",
+    "nameEn": "TRT Haber",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png"
+  },
+  {
+    "id": "marjaeyat",
+    "nameFa": "مرجعیت",
+    "nameEn": "Marjaeyat",
+    "category": "مذهبی",
+    "sources": [
+      {
+        "url": "https://livefa.marjaeyattv.com/mtv_fa/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/A%26E_Network_%28Australia%29_logo.svg/960px-A%26E_Network_%28Australia%29_logo.svg.png"
+  },
+  {
+    "id": "shabake_sepehr",
+    "nameFa": "شبکه سپهر",
+    "nameEn": "Shabake Sepehr",
+    "category": "سراسری",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/sepehr/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Sepehrtv.png/960px-Sepehrtv.png"
+  },
+  {
+    "id": "trt_avaz",
+    "nameFa": "TRT AVAZ",
+    "nameEn": "TRT AVAZ",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://tv-trtavaz.medya.trt.com.tr/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TRT_Avaz_logo.svg/960px-TRT_Avaz_logo.svg.png"
+  },
+  {
+    "id": "3",
+    "nameFa": "تلوبیون ورزشی 3",
+    "nameEn": "تلوبیون ورزشی 3",
+    "category": "اختصاصی تلوبیون",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/sport3/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://ncdn.telewebion.ir/twsport3/live/playlist.m3u8",
+        "label": "سرور2",
+        "region": "worldwide"
+      },
+      {
+        "url": "http://46.245.122.6:8080/hls2/stream03.m3u8",
+        "label": "سرورمناسب ایران",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://www.tricolor.ru/frontend-2023/img/svg/logo.svg"
+  },
+  {
+    "id": "kral_tv",
+    "nameFa": "Kral Tv",
+    "nameEn": "Kral Tv",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://dogus-live.daioncdn.net/kralpoptv/kralpoptv_720p.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/GeEDOPN.png"
+  },
+  {
+    "id": "trt_belgesel",
+    "nameFa": "TRT Belgesel",
+    "nameEn": "TRT Belgesel",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TRT_Belgesel_logo_%282019-%29.svg/960px-TRT_Belgesel_logo_%282019-%29.svg.png"
+  },
+  {
+    "id": "power_turk",
+    "nameFa": "Power Turk",
+    "nameEn": "Power Turk",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "http://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/9OPoXQG.png"
+  },
+  {
+    "id": "beitolabbas",
+    "nameFa": "بیت العباس علیه السلام",
+    "nameEn": "Beitolabbas",
+    "category": "مذهبی",
+    "sources": [
+      {
+        "url": "http://live.beitolabbas.tv/live/beitolabbastv.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/s8PfUQy.png"
+  },
+  {
+    "id": "gold_star",
+    "nameFa": "گلد استار",
+    "nameEn": "Gold Star",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://piraxy.tamashaland.com/cors?url=https://moviethls.wns.live/hls/stream.m3u8",
+        "label": "سرور 2",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://moviethls.wns.live/hls/stream.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/4ySO71h.png"
+  },
+  {
+    "id": "power_turk_slow",
+    "nameFa": "Power Turk Slow",
+    "nameEn": "Power Turk Slow",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "http://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tQSoQXW.png"
+  },
+  {
+    "id": "trt_muzik",
+    "nameFa": "TRT MUZIK",
+    "nameEn": "TRT MUZIK",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/JgUzRH8.png"
+  },
+  {
+    "id": "emamreza",
+    "nameFa": "پخش زنده تصاویر حرم مطهر رضوی",
+    "nameEn": "EmamReza",
+    "category": "مذهبی",
+    "sources": [
+      {
+        "url": "https://stream01.nasimrezvan.com/hls/RpnpimQkhQvuAXZrPBbvEJwL/index.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "trt_3_tbmm_tv",
+    "nameFa": "TRT 3 - TBMM TV",
+    "nameEn": "TRT 3 - TBMM TV",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://meclistv-live.ercdn.net/meclistv/meclistv_720p.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/YRiulCU.png"
+  },
+  {
+    "id": "2",
+    "nameFa": "تلوبیون ورزشی 2",
+    "nameEn": "تلوبیون ورزشی 2",
+    "category": "اختصاصی تلوبیون",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/sport2/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://ncdn.telewebion.ir/twsport2/live/playlist.m3u8",
+        "label": "سرور2",
+        "region": "worldwide"
+      },
+      {
+        "url": "http://46.245.122.6:8080/hls2/stream02.m3u8",
+        "label": "سرورمناسب ایران",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://www.tricolor.ru/frontend-2023/img/svg/logo.svg"
+  },
+  {
+    "id": "beyaz",
+    "nameFa": "Beyaz",
+    "nameEn": "Beyaz",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/uykIdML.png"
+  },
+  {
+    "id": "tolo_tv",
+    "nameFa": "طلوع تی‌وی",
+    "nameEn": "Tolo TV",
+    "category": "افغانستان",
+    "sources": [
+      {
+        "url": "https://tgn.bozztv.com/eshgtv-dvrfl05/gin-tolohd/tracks-v1a1/mono.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/en/c/ca/TOLO_TV_logo_2016.png"
+  },
+  {
+    "id": "tatlises_tv",
+    "nameFa": "TATLISES TV",
+    "nameEn": "TATLISES TV",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://live.artidijitalmedya.com/artidijital_tatlisestv/tatlisestv/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/et1sbyq.png"
+  },
+  {
+    "id": "ganje_hozour_tv",
+    "nameFa": "گنج حضور",
+    "nameEn": "Ganje Hozour TV",
+    "category": "مذهبی",
+    "sources": [
+      {
+        "url": "https://media.parvizshahbazi.com/ganjehozour/Main_tv/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/TnQYtKh.png"
+  },
+  {
+    "id": "ofogh",
+    "nameFa": "شبکه افق",
+    "nameEn": "ofogh",
+    "category": "سراسری",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/ofogh/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/fe/Ofogh_TV_logo.svg/960px-Ofogh_TV_logo.svg.png"
+  },
+  {
+    "id": "kurd_channel",
+    "nameFa": "کانال کوردی",
+    "nameEn": "Kurd Channel",
+    "category": "کوردی",
+    "sources": [
+      {
+        "url": "https://kurdchhls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/xPwzad9.png"
+  },
+  {
+    "id": "farsi_tv",
+    "nameFa": "فارسی تی‌وی",
+    "nameEn": "Farsi Tv",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://farsitvlive.b-cdn.net/farsitvlive/farsitvlive.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.ibb.co/TmfPhG3/farsi-tv.png"
+  },
+  {
+    "id": "dmax_turkiye",
+    "nameFa": "DMAX Turkiye",
+    "nameEn": "DMAX Turkiye",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://dogus-live.daioncdn.net/dmax/dmax.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "ch_278",
+    "nameFa": "شبکه رضوی",
+    "nameEn": "شبکه رضوی",
+    "category": "اختصاصی تلوبیون",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/razavi/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://static.telewebion.com/channelsLogo/85f466a7-7d17-4ce8-bee6-13da4ff5deb1/default"
+  },
+  {
+    "id": "persiana_rap",
+    "nameFa": "پرشیانا رپ",
+    "nameEn": "Persiana Rap",
+    "category": "پرشیانا",
+    "sources": [
+      {
+        "url": "https://raphls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "ch_280",
+    "nameFa": "رادیو آینه",
+    "nameEn": "رادیو آینه",
+    "category": "رادیو - اخبار",
+    "sources": [
+      {
+        "url": "http://107.181.227.250:8244/;stream",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ]
+  },
+  {
+    "id": "hodhod",
+    "nameFa": "هدهد",
+    "nameEn": "HodHod",
+    "category": "کودک و نوجوان",
+    "sources": [
+      {
+        "url": "https://northtelecom.b-cdn.net/hodhodtv.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/b2pgPW8.png"
+  },
+  {
+    "id": "ch_282",
+    "nameFa": "شبکه نوا",
+    "nameEn": "شبکه نوا",
+    "category": "اختصاصی تلوبیون",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/nava/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/SVkDShV.png"
+  },
+  {
+    "id": "ton_tv",
+    "nameFa": "Ton Tv",
+    "nameEn": "Ton Tv",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/f0Soeob.png"
+  },
+  {
+    "id": "tmtv",
+    "nameFa": "تی ام تی‌وی",
+    "nameEn": "TmTv",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "https://hls.tmtv.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://pic.rutubelist.ru/user/e4/1a/e41adeea8bab9f9e5c557709e82ecc95.jpg"
+  },
+  {
+    "id": "zagros_tv",
+    "nameFa": "زاگرس تی‌وی",
+    "nameEn": "Zagros Tv",
+    "category": "عربی",
+    "sources": [
+      {
+        "url": "https://5a3ed7a72ed4b.streamlock.net/zagrostv/SMIL:myStream.smil/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/e/e4/Kermanshah_Zaghros.svg/960px-Kermanshah_Zaghros.svg.png"
+  },
+  {
+    "id": "shabake_5",
+    "nameFa": "شبکه تهران",
+    "nameEn": "Shabake 5",
+    "category": "سراسری",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/tehran/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/IRIBTV5.svg/500px-IRIBTV5.svg.png"
+  },
+  {
+    "id": "dream_turk",
+    "nameFa": "Dream Turk",
+    "nameEn": "Dream Turk",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/vJ8VaZi.png"
+  },
+  {
+    "id": "power_love",
+    "nameFa": "Power Love",
+    "nameEn": "Power Love",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "http://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/0RzUswR.png"
+  },
+  {
+    "id": "quran",
+    "nameFa": "شبکه قرآن",
+    "nameEn": "Quran",
+    "category": "سراسری",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/quran/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/nc7X3Ux.png"
+  },
+  {
+    "id": "number_1_turk",
+    "nameFa": "NUMBER 1 TURK",
+    "nameEn": "NUMBER 1 TURK",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e187770143.smil/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/18zjk3q.png"
+  },
+  {
+    "id": "power_turk_akustik",
+    "nameFa": "Power Turk Akustik",
+    "nameEn": "Power Turk Akustik",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "http://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/driabBO.png"
+  },
+  {
+    "id": "trt_kurdi_1",
+    "nameFa": "TRT KURDI",
+    "nameEn": "TRT KURDI",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/960px-TRT_Kurd%C3%AE_logo.svg.png"
+  },
+  {
+    "id": "cbsn_boston",
+    "nameFa": "سی‌بی‌اس‌ان بوستون",
+    "nameEn": "CBSN Boston",
+    "category": "اخبار",
+    "sources": [
+      {
+        "url": "https://dai.google.com/linear/hls/event/dHA193vxQ_WqZNVoC-W5MA/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/9un7R3N.png"
+  },
+  {
+    "id": "1_1",
+    "nameFa": "شبکه +1",
+    "nameEn": "شبکه +1",
+    "category": "اختصاصی تلوبیون",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/tv1plus/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://www.tricolor.ru/frontend-2023/img/svg/logo.svg"
+  },
+  {
+    "id": "skate_phantom_flex_4k",
+    "nameFa": "skate phantom flex 4k",
+    "nameEn": "skate phantom flex 4k",
+    "category": "مستند",
+    "sources": [
+      {
+        "url": "http://sample.vodobox.net/skate_phantom_flex_4k/skate_phantom_flex_4k.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/5KlJk5n.png"
+  },
+  {
+    "id": "power_tv",
+    "nameFa": "Power TV",
+    "nameEn": "Power TV",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "http://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlists.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/vBNZ3xW.png"
+  },
+  {
+    "id": "sports_tv",
+    "nameFa": "Sports TV",
+    "nameEn": "Sports TV",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://live.sportstv.com.tr/hls/low/sportstv_hd/index.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tGTVcVe.jpg"
+  },
+  {
+    "id": "haberturk",
+    "nameFa": "Haberturk",
+    "nameEn": "Haberturk",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://ciner-live.daioncdn.net/haberturktv/haberturktv.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/6Tw3rUp.png"
+  },
+  {
+    "id": "halk_tv",
+    "nameFa": "Halk Tv",
+    "nameEn": "Halk Tv",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://halktv-live.daioncdn.net/halktv/halktv.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/xM0HA30.png"
+  },
+  {
+    "id": "koala_tv",
+    "nameFa": "کوآلا تی‌وی",
+    "nameEn": "Koala tv",
+    "category": "مستند",
+    "sources": [
+      {
+        "url": "http://playertest.longtailvideo.com/adaptive/wowzaid3/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://salintv.com/scraper/w-i-z.php?name=ITC",
+        "label": "سرور 1",
+        "region": "iran"
+      },
+      {
+        "url": "https://www.fam.ir/player/nvod1/igap",
+        "label": "سرور 2",
+        "region": "iran"
+      },
+      {
+        "url": "https://www.aparatchii.com/farsi-series-tv/gem-series",
+        "label": "سرور 3",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/D6KBLB8.png"
+  },
+  {
+    "id": "cgtn_arabic",
+    "nameFa": "سی جی تی ان عربی",
+    "nameEn": "CGTN Arabic",
+    "category": "عربی",
+    "sources": [
+      {
+        "url": "https://arabic-livews.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/AkFFrS7.png"
+  },
+  {
+    "id": "persiana_china",
+    "nameFa": "پرشیانا چین",
+    "nameEn": "Persiana China",
+    "category": "پرشیانا",
+    "sources": [
+      {
+        "url": "https://chinahls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Persiana%20China.jpeg"
+  },
+  {
+    "id": "persiana_podcast",
+    "nameFa": "پرشیانا پادکست",
+    "nameEn": "Persiana Podcast",
+    "category": "پرشیانا",
+    "sources": [
+      {
+        "url": "https://podhls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "persiana_voyage",
+    "nameFa": "پرشیانا ویاژ",
+    "nameEn": "Persiana Voyage",
+    "category": "پرشیانا",
+    "sources": [
+      {
+        "url": "https://voyhls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "gem_documentary",
+    "nameFa": "جم مستند",
+    "nameEn": "Gem Documentary",
+    "category": "شبکه های جم",
+    "sources": [
+      {
+        "url": "https://gems1.ardanmi.com/live/ELqdYL1kf_TSjpHtSqHf6w__/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://stream.bitaneshan.com/play/QcNw5Gc0gMhuqNTT9fXDAQ__/master.m3u8",
+        "label": "سرورخارج2",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/4YyMaxh.png"
+  },
+  {
+    "id": "sintel",
+    "nameFa": "سینتل",
+    "nameEn": "Sintel",
+    "category": "مستند",
+    "sources": [
+      {
+        "url": "https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/fO71WzC.jpg"
+  },
+  {
+    "id": "haber_global",
+    "nameFa": "Haber Global",
+    "nameEn": "Haber Global",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://ensonhaber-live.ercdn.net/haberglobal/haberglobal.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/fu6XeGS.png"
+  },
+  {
+    "id": "didaniha",
+    "nameFa": "دیدنی ها",
+    "nameEn": "DidaniHA",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "https://932y493eljv8-hls-live.5centscdn.com/didiptv3/aniha3.stream/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/i2AP0hp.png"
+  },
+  {
+    "id": "radio_doshat",
+    "nameFa": "رادیو دوشات",
+    "nameEn": "radio doshat",
+    "category": "رادیو - موزیک",
+    "sources": [
+      {
+        "url": "http://dstt.ir:8000/dsradio.mp3",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "http://185.137.24.213:8000/dsradio.mp3",
+        "label": "سرور مناسب ایران",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "bloomberg_ht",
+    "nameFa": "BLOOMBERG HT",
+    "nameEn": "BLOOMBERG HT",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://bloomberght-live.daioncdn.net/bloomberght/bloomberght.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/bmkXfIE.png"
+  },
+  {
+    "id": "quran_1",
+    "nameFa": "رادیو جهانی قرآن",
+    "nameEn": "quran",
+    "category": "رادیو - مذهبی",
+    "sources": [
+      {
+        "url": "http://104.167.2.55:8000/;",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/nc7X3Ux.png"
+  },
+  {
+    "id": "ntv",
+    "nameFa": "NTV",
+    "nameEn": "NTV",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "http://dogus.daioncdn.net/ntv/ntv.m3u8?ce=3&&app=7c4bb802-0c41-409e-8cd2-799984995694",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://play-lh.googleusercontent.com/YwH6c1AqIM7LFOIBx0taFOmdHeoyIhLChk8PZCEHMtdm06-fK4fmpmsTl9tMjDRHSvOtz6gFKQygccgXQgAVSTE"
+  },
+  {
+    "id": "football_hd",
+    "nameFa": "فوتبال HD",
+    "nameEn": "Football HD",
+    "category": "ورزشی",
+    "sources": [
+      {
+        "url": "https://live.teleradiocom.tj/8/3m.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/mQfJmaS.png"
+  },
+  {
+    "id": "shabake_amozesh",
+    "nameFa": "شبکه آموزش",
+    "nameEn": "Shabake Amozesh",
+    "category": "سراسری",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/amouzesh/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Amouzesh_TV_logo_%282023%29.svg/500px-Amouzesh_TV_logo_%282023%29.svg.png"
+  },
+  {
+    "id": "shabake_salamat",
+    "nameFa": "شبکه سلامت",
+    "nameEn": "Shabake Salamat",
+    "category": "سراسری",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/salamat/live/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/fa/f/f0/IRIB_Salamat_Logo.png"
+  },
+  {
+    "id": "trt_eba_ilk",
+    "nameFa": "TRT Eba ILK",
+    "nameEn": "TRT Eba ILK",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://tv-e-okul00.medya.trt.com.tr/master.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "persiana_travel",
+    "nameFa": "پرشیانا تراول",
+    "nameEn": "Persiana Travel",
+    "category": "پرشیانا",
+    "sources": [
+      {
+        "url": "https://ptravelhls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "iran_national_revolution",
+    "nameFa": "آی‌ان‌آر",
+    "nameEn": "Iran National Revolution",
+    "category": "اخبار",
+    "sources": [
+      {
+        "url": "https://hls.irannrtv.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "kalemeh_tv",
+    "nameFa": "کلمه تی‌وی",
+    "nameEn": "Kalemeh TV",
+    "category": "اخبار",
+    "sources": [
+      {
+        "url": "https://player.kalemeh.tv/live/ngrp:kalemeh_all/playlist.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      },
+      {
+        "url": "https://klmhls.wns.live/hls/stream.m3u8",
+        "label": "سرور1",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/RsKKULI.png"
+  },
+  {
+    "id": "gulf_movies",
+    "nameFa": "گلف موویز",
+    "nameEn": "Gulf Movies",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://stream.cisk.tech/gulfmovie/index.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/sJw1HtY.png"
+  },
+  {
+    "id": "fox_news",
+    "nameFa": "فاکس نیوز",
+    "nameEn": "Fox News",
+    "category": "اخبار",
+    "sources": [
+      {
+        "url": "https://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://radio.foxnews.com/wp-content/uploads/2017/10/default_logo-150x150.png"
+  },
+  {
+    "id": "eplanet_tv",
+    "nameFa": "ای پلنت",
+    "nameEn": "ePlanet TV",
+    "category": "اخبار",
+    "sources": [
+      {
+        "url": "https://eplhls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/UbWOhDx.png"
+  },
+  {
+    "id": "now_usa",
+    "nameFa": "آمریکا هم‌اکنون",
+    "nameEn": "NOW USA",
+    "category": "اخبار",
+    "sources": [
+      {
+        "url": "https://ca.onetvapi.win:8443/nowushls.wns.live/hls/stream.m3u8?token=onetv202",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "arko_tv",
+    "nameFa": "آرکو تی‌وی",
+    "nameEn": "Arko TV",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://arkhls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "royal_tv",
+    "nameFa": "رویال تی‌وی",
+    "nameEn": "Royal TV",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "https://arvhls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/OCnrNm1.png"
+  },
+  {
+    "id": "atrina_tv",
+    "nameFa": "آترینا تی‌وی",
+    "nameEn": "Atrina TV",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "https://atrihls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "ayaz_tv",
+    "nameFa": "ایاز تی‌وی",
+    "nameEn": "Ayaz TV",
+    "category": "موزیک",
+    "sources": [
+      {
+        "url": "https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://www.ayaztv.com/storage/assets/site_logo.png"
+  },
+  {
+    "id": "zed_tv",
+    "nameFa": "ضد تی‌وی",
+    "nameEn": "Zed TV",
+    "category": "اخبار",
+    "sources": [
+      {
+        "url": "https://zedhls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/EYU0kfP.png"
+  },
+  {
+    "id": "shabakeh_7",
+    "nameFa": "شبکه 7",
+    "nameEn": "Shabakeh 7",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "https://sh7hls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/oHmh5Jb.png"
+  },
+  {
+    "id": "project_leon",
+    "nameFa": "پراجکت لئون",
+    "nameEn": "Project Leon",
+    "category": "اخبار",
+    "sources": [
+      {
+        "url": "https://pleonhls.wns.live/hls/stream.m3u8",
+        "label": "سرورمناسب خارج۱",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://ca.onetvapi.win:8443/pleonhls.wns.live/hls/stream.m3u8?token=onetv202",
+        "label": "سرورمناسب ایران۱",
+        "region": "iran"
+      }
+    ],
+    "logo": "https://www.hathway.com/digitaltv-images/HATHWAY-C-CHANNEL.jpg"
+  },
+  {
+    "id": "kanal_7",
+    "nameFa": "کانال 7",
+    "nameEn": "Kanal 7",
+    "category": "ترکی",
+    "sources": [
+      {
+        "url": "https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8",
+        "label": "اصلی",
+        "region": "unknown"
+      }
+    ],
+    "logo": "https://i.imgur.com/INU92gi.png"
+  }
+]

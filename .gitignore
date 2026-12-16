@@ -1,0 +1,12 @@
+# Local tooling
+.claude/
+.DS_Store
+
+# Release artifacts are attached to GitHub releases, not committed
+dist/
+
+# graphify: machine-local files (the graph, report and labels are committed)
+graphify-out/cache/
+graphify-out/.graphify_python
+graphify-out/.graphify_root
+graphify-out/cost.json

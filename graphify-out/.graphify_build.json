@@ -1,0 +1,1 @@
+{"excludes": ["android/app/src/main/res/**", "ios/Runner/Assets.xcassets/**", "macos/Runner/Assets.xcassets/**", "assets/branding/mark.png", "assets/branding/logo.png", "assets/branding/logo_macos.png", "assets/branding/logo.svg"]}
