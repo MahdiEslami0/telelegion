@@ -5,7 +5,7 @@
 <h1 align="center">Telelegion</h1>
 
 <p align="center">
-  Live satellite TV and radio for Persian-speaking audiences — 395 channels,<br>
+  Live satellite TV and radio for Persian-speaking audiences — 411 channels,<br>
   with the fastest stream source for every channel picked automatically.
 </p>
 
@@ -25,6 +25,8 @@ and reliability, depending on where the viewer is. Telelegion hides that:
   player moves to the next source on its own.
 - **Floating playback** — an always-on-top mini player on macOS, system
   picture-in-picture on Android.
+- **Full screen** — native full screen on macOS, a borderless full-screen
+  window on Windows, and landscape on phones.
 - **Favorites, search and 21 categories** (TV and radio), with a right-to-left
   Persian interface.
 - **Material 3 design** with light, dark and system themes, generated from the
@@ -169,7 +171,8 @@ flutter build ios --release --no-codesign
 ```
 
 Keyboard shortcuts in the player: `Space` play/pause, `N` next source,
-`S` sources, `F` favorite, `P` floating mode, `Esc` back.
+`S` sources, `F` full screen, `L` favorite, `P` floating mode, `Esc` leave full
+screen, then back. Double-clicking the video toggles full screen on desktop.
 
 ## Refreshing the code graph
 
