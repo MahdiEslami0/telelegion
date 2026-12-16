@@ -63,9 +63,14 @@ class SourceProbeResult {
     required this.latencyMs,
     this.bandwidthKbps,
     this.error,
+    this.playUrl,
   });
 
   final StreamSource source;
+
+  /// What to hand the player: the source itself, the variant it would pick,
+  /// or a local slim master (see `HlsMaster`).
+  final String? playUrl;
   final bool ok;
   final int latencyMs;
   final int? bandwidthKbps;

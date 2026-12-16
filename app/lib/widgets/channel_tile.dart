@@ -1,7 +1,10 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 
 import '../models/category_meta.dart';
 import '../models/channel.dart';
+import '../services/source_racer.dart';
 import 'channel_logo.dart';
 import 'theme_mode_switch.dart';
 
@@ -20,6 +23,26 @@ class _ChannelCardState extends State<ChannelCard> {
   /// Keyboard / TV-remote focus: shown as a primary outline and a slight lift,
   /// since the default 10% focus overlay is invisible from a sofa.
   bool _focused = false;
+
+  Timer? _prewarm;
+
+  /// Resting the pointer (or TV focus) on a card starts the source race, so
+  /// the channel is usually ready by the time it is opened. The short delay
+  /// skips cards merely passed over.
+  void _schedulePrewarm(
+    bool active, {
+    Duration delay = const Duration(milliseconds: 150),
+  }) {
+    _prewarm?.cancel();
+    if (!active) return;
+    _prewarm = Timer(delay, () => SourceRacer.instance.prewarm(widget.channel));
+  }
+
+  @override
+  void dispose() {
+    _prewarm?.cancel();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -40,7 +63,12 @@ class _ChannelCardState extends State<ChannelCard> {
         ),
         child: InkWell(
           onTap: widget.onTap,
-          onFocusChange: (f) => setState(() => _focused = f),
+          onTapDown: (_) => SourceRacer.instance.prewarm(widget.channel),
+          onHover: _schedulePrewarm,
+          onFocusChange: (f) {
+            setState(() => _focused = f);
+            _schedulePrewarm(f, delay: const Duration(milliseconds: 300));
+          },
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [

@@ -9,7 +9,7 @@ import '../models/channel.dart';
 import '../platform/floating_player.dart';
 import '../platform/fullscreen.dart';
 import '../services/app_settings.dart';
-import '../services/source_ranker.dart';
+import '../services/source_racer.dart';
 import '../models/category_meta.dart';
 import '../theme/app_theme.dart';
 import '../widgets/channel_logo.dart';
@@ -27,12 +27,12 @@ class PlayerScreen extends StatefulWidget {
 class _PlayerScreenState extends State<PlayerScreen> {
   late final Player _player;
   late final VideoController _controller;
-  final _ranker = SourceRanker();
+  late ChannelRace _race;
 
-  List<SourceProbeResult> _results = [];
   StreamSource? _active;
-  int _sourceIndex = 0;
-  List<StreamSource> _ordered = [];
+
+  /// Sources tried since the last manual choice, so failover moves on.
+  final _tried = <String>{};
   bool _ranking = true;
   bool _buffering = true;
   bool _playing = false;
@@ -45,13 +45,15 @@ class _PlayerScreenState extends State<PlayerScreen> {
   StreamSubscription<bool>? _playingSub;
   StreamSubscription<String>? _errorSub;
   StreamSubscription<Duration>? _posSub;
+  StreamSubscription<int?>? _widthSub;
   int _stallTicks = 0;
 
-  static const _headers = {
-    'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15',
-    'Accept': '*/*',
-    'Connection': 'keep-alive',
-  };
+  /// True once the current source shows a frame or its clock moves.
+  bool _started = false;
+
+  /// Fails over when a source opens but never starts.
+  Timer? _startWatchdog;
+  static const _startTimeout = Duration(seconds: 10);
 
   @override
   void initState() {
@@ -94,7 +96,11 @@ class _PlayerScreenState extends State<PlayerScreen> {
       if (!mounted || error.trim().isEmpty) return;
       _failover(reason: 'خطای پخش');
     });
-    _posSub = _player.stream.position.listen((_) {
+    _widthSub = _player.stream.width.listen((w) {
+      if ((w ?? 0) > 0) _markStarted();
+    });
+    _posSub = _player.stream.position.listen((position) {
+      if (position > Duration.zero) _markStarted();
       // Detect prolonged stall while supposedly playing.
       if (_playing && _buffering) {
         _stallTicks++;
@@ -107,75 +113,85 @@ class _PlayerScreenState extends State<PlayerScreen> {
       }
     });
 
+    _tuneForLiveStart();
     _boot();
   }
 
-  Future<void> _boot() async {
-    // 1) Start immediately with Iran-first order — no waiting on probes.
-    _ordered = _ranker.quickOrder(widget.channel);
-    setState(() {
-      _ranking = true;
-      _status = 'پخش فوری · بهینه‌سازی سورس در پس‌زمینه';
-    });
-    await _playAt(0);
-
-    // 2) Rank in background; if a clearly better source appears, switch.
-    final ranked = await _ranker.rank(
-      widget.channel,
-      timeout: const Duration(seconds: 3),
-      onProgress: (r) {
-        if (!mounted) return;
-        setState(() {
-          _results = [..._results.where((x) => x.source.url != r.source.url), r]
-            ..sort((a, b) => a.score.compareTo(b.score));
-        });
-      },
+  /// mpv settings for live TV (on top of media_kit's defaults): give up on a
+  /// broken segment sooner, so failover reaches the next source quickly.
+  Future<void> _tuneForLiveStart() async {
+    final native = _player.platform;
+    if (native is! NativePlayer) return;
+    await native.setProperty(
+      'demuxer-lavf-o',
+      [
+        'seg_max_retry=2',
+        'strict=experimental',
+        'allowed_extensions=ALL',
+        'protocol_whitelist=[udp,rtp,tcp,tls,data,file,http,https,crypto]',
+      ].join(','),
     );
-    if (!mounted) return;
-
-    final ok = ranked.where((r) => r.ok).map((r) => r.source).toList();
-    setState(() {
-      _ranking = false;
-      _results = ranked;
-      if (ok.isNotEmpty) _ordered = ok;
-    });
-
-    if (ok.isNotEmpty &&
-        _active != null &&
-        ok.first.url != _active!.url &&
-        ranked.first.ok &&
-        ranked.first.latencyMs + 120 <
-            (_results
-                    .where((r) => r.source.url == _active!.url)
-                    .map((r) => r.latencyMs)
-                    .firstOrNull ??
-                9999)) {
-      setState(() => _status = 'تعویض به سورس سریع‌تر…');
-      await _playAt(0);
-    } else if (_active != null) {
-      setState(() => _status = 'زنده · ${_active!.label}');
-    }
   }
 
-  Future<void> _playAt(int index) async {
-    if (_ordered.isEmpty) return;
-    final i = index.clamp(0, _ordered.length - 1);
-    final source = _ordered[i];
+  void _markStarted() {
+    if (_started || !mounted) return;
+    _started = true;
+    _startWatchdog?.cancel();
+  }
+
+  /// Races every source at once and plays the first that answers.
+  Future<void> _boot({bool fresh = false}) async {
+    _race = SourceRacer.instance.race(widget.channel, fresh: fresh);
+    _race.changes.addListener(_onRaceProgress);
+    final race = _race;
+    _tried.clear();
     setState(() {
-      _sourceIndex = i;
+      _ranking = !race.finished;
+      _status = widget.channel.sources.length > 1
+          ? 'یافتن سریع‌ترین سورس…'
+          : 'اتصال…';
+    });
+
+    final winner = await race.winner.timeout(
+      const Duration(seconds: 8),
+      onTimeout: () => null,
+    );
+    if (!mounted || race != _race) return;
+    // No source answered the race: let the player try them anyway (it may
+    // reach what a probe could not).
+    await _play(winner?.source ?? race.order.first);
+  }
+
+  void _onRaceProgress() {
+    if (!mounted) return;
+    setState(() => _ranking = !_race.finished);
+  }
+
+  List<StreamSource> get _ordered => _race.order;
+
+  Future<void> _play(StreamSource source) async {
+    _tried.add(source.url);
+    _started = false;
+    _stallTicks = 0;
+    _startWatchdog?.cancel();
+    setState(() {
       _active = source;
       _buffering = true;
       _status = 'اتصال · ${source.label}';
       _switching = true;
     });
 
+    final url = _race.resultFor(source)?.playUrl ?? source.url;
     try {
-      await _player.open(Media(source.url, httpHeaders: _headers), play: true);
+      await _player.open(Media(url, httpHeaders: streamHeaders), play: true);
       await _player.setVolume(100);
       if (!mounted) return;
       setState(() {
         _switching = false;
         _status = 'زنده · ${source.label}';
+      });
+      _startWatchdog = Timer(_startTimeout, () {
+        if (!_started) _failover(reason: 'شروع نشد');
       });
       _bumpChrome();
     } catch (_) {
@@ -190,21 +206,20 @@ class _PlayerScreenState extends State<PlayerScreen> {
     if (_switching) return;
     _lastFailover = now;
 
-    if (_sourceIndex + 1 >= _ordered.length) {
+    final next = _ordered.where((s) => !_tried.contains(s.url)).firstOrNull;
+    if (next == null) {
+      _startWatchdog?.cancel();
       setState(() => _status = 'پخش ناموفق — همه سورس‌ها امتحان شدند');
       return;
     }
     setState(() => _status = '$reason — سورس بعدی…');
-    await _playAt(_sourceIndex + 1);
+    await _play(next);
   }
 
+  /// "Test again" in the sources sheet: a fresh race, fastest source wins.
   Future<void> _refreshRanking() async {
-    await _ranker.invalidate(widget.channel.id);
-    setState(() {
-      _results = [];
-      _ranking = true;
-    });
-    await _boot();
+    _race.changes.removeListener(_onRaceProgress);
+    await _boot(fresh: true);
   }
 
   /// Bumped on every state change so the sources sheet can rebuild live.
@@ -233,6 +248,9 @@ class _PlayerScreenState extends State<PlayerScreen> {
     _playingSub?.cancel();
     _errorSub?.cancel();
     _posSub?.cancel();
+    _widthSub?.cancel();
+    _startWatchdog?.cancel();
+    _race.changes.removeListener(_onRaceProgress);
     _floating.active.removeListener(_onFloatingChanged);
     _fullscreen.active.removeListener(_onFullscreenChanged);
     FocusManager.instance.removeListener(_onFocusMoved);
@@ -250,12 +268,7 @@ class _PlayerScreenState extends State<PlayerScreen> {
     super.dispose();
   }
 
-  SourceProbeResult? _probeFor(StreamSource s) {
-    for (final r in _results) {
-      if (r.source.url == s.url) return r;
-    }
-    return null;
-  }
+  SourceProbeResult? _probeFor(StreamSource s) => _race.resultFor(s);
 
   Future<void> _showSources() async {
     _chromeTimer?.cancel();
@@ -271,7 +284,8 @@ class _PlayerScreenState extends State<PlayerScreen> {
           probeFor: _probeFor,
           onSelect: (i) {
             Navigator.of(context).pop();
-            _playAt(i);
+            _tried.clear();
+            _play(_ordered[i]);
           },
           onRetest: () {
             Navigator.of(context).pop();
@@ -497,7 +511,14 @@ class _PlayerScreenState extends State<PlayerScreen> {
                                       ),
                                       _BottomBar(
                                         active: _active,
-                                        activeIndex: _sourceIndex,
+                                        activeIndex: _active == null
+                                            ? 0
+                                            : _ordered
+                                                  .indexWhere(
+                                                    (s) =>
+                                                        s.url == _active!.url,
+                                                  )
+                                                  .clamp(0, 99),
                                         sourceCount: _ordered.length,
                                         probe: _active == null
                                             ? null
@@ -1026,7 +1047,7 @@ class _SourcesSheet extends StatelessWidget {
                       Text(
                         ranking
                             ? 'در حال سنجش سرعت سورس‌ها…'
-                            : 'مرتب‌شده بر اساس سرعت و کیفیت',
+                            : 'همه همزمان تست شدند · سریع‌ترین اول',
                         style: theme.textTheme.bodyMedium?.copyWith(
                           color: theme.colorScheme.onSurfaceVariant,
                         ),
