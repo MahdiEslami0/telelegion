@@ -313,6 +313,20 @@
     "logo": "https://i.imgur.com/SMtSinK.png"
   },
   {
+    "id": "night_lounge",
+    "nameFa": "نایت لونج",
+    "nameEn": "Night Lounge",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "http://live.redtraffic.xyz/hardcore.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/dLSKBEn.png"
+  },
+  {
     "id": "gem_food_2",
     "nameFa": "جم فود 2",
     "nameEn": "Gem Food 2",
@@ -422,6 +436,20 @@
       }
     ],
     "logo": "https://i.imgur.com/X38vWJ1.png"
+  },
+  {
+    "id": "studio_vista",
+    "nameFa": "استودیو ویستا",
+    "nameEn": "Studio Vista",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "http://live.redtraffic.xyz/milf.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/U4sKHWy.png"
   },
   {
     "id": "river",
@@ -1036,6 +1064,20 @@
     "logo": "https://i.imgur.com/1l7SCCu.png"
   },
   {
+    "id": "velvet_hd",
+    "nameFa": "ولوت اچ‌دی",
+    "nameEn": "Velvet HD",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "http://live.redtraffic.xyz/lesbian.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://seeklogo.com/images/C/channel-4u-maxstream-logo-E4A5CAF8C2-seeklogo.com.png"
+  },
+  {
     "id": "star_tv",
     "nameFa": "استار تی‌وی",
     "nameEn": "Star Tv",
@@ -1198,6 +1240,20 @@
     "logo": "https://i.imgur.com/5KlJk5n.png"
   },
   {
+    "id": "ancient_aliens",
+    "nameFa": "انشینت الیئنز",
+    "nameEn": "Ancient Aliens",
+    "category": "مستند",
+    "sources": [
+      {
+        "url": "https://jmp2.uk/plu-6887a8fd8e92b5e0a7244e88.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/55RpaF3.png"
+  },
+  {
     "id": "iran_nama",
     "nameFa": "ایران نما",
     "nameEn": "Iran Nama",
@@ -1271,6 +1327,20 @@
       }
     ],
     "logo": "https://i.imgur.com/hgIro9r.png"
+  },
+  {
+    "id": "pulse_room",
+    "nameFa": "پالس روم",
+    "nameEn": "Pulse Room",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "http://live.redtraffic.xyz/interracial.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/5KlJk5n.png"
   },
   {
     "id": "kanal_d",
@@ -1542,6 +1612,20 @@
       }
     ],
     "logo": "https://i.imgur.com/eBOzTMO.jpeg"
+  },
+  {
+    "id": "trio_stage",
+    "nameFa": "تریو استیج",
+    "nameEn": "Trio Stage",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "http://live.redtraffic.xyz/threesome.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
   },
   {
     "id": "persiana_docs",
@@ -2266,6 +2350,20 @@
     "logo": "https://i.imgur.com/r8MmFRX.png"
   },
   {
+    "id": "eighties_rewind",
+    "nameFa": "ایتی‌ز ریوایند",
+    "nameEn": "80s Rewind",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://jmp2.uk/plu-5ca525b650be2571e3943c63.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
     "id": "eslah_tv",
     "nameFa": "اصلاح تیوی",
     "nameEn": "Eslah TV",
@@ -2443,6 +2541,20 @@
       }
     ],
     "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
+    "id": "bar_rescue",
+    "nameFa": "بار ریسکیو",
+    "nameEn": "Bar Rescue",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "https://jmp2.uk/plu-60a3d889a5b3690008dc7fe8.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png"
   },
   {
     "id": "shabake_khozestan",
@@ -2653,6 +2765,20 @@
       }
     ],
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png/500px-Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png"
+  },
+  {
+    "id": "afv_tv",
+    "nameFa": "ای اف وی",
+    "nameEn": "AFV",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "https://jmp2.uk/plu-691cf0410a78a9ce61ad2121.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/Sdvg5h2.png"
   },
   {
     "id": "khane_film",
@@ -3754,6 +3880,20 @@
     "logo": "https://i.ibb.co/r2k71w5N/download.png"
   },
   {
+    "id": "amber_channel",
+    "nameFa": "امبر چنل",
+    "nameEn": "Amber Channel",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "http://live.redtraffic.xyz/bigtits.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/FkyueH6.png"
+  },
+  {
     "id": "bloomberg",
     "nameFa": "بلومبرگ",
     "nameEn": "Bloomberg",
@@ -4698,6 +4838,20 @@
     "logo": "https://static.telewebion.com/channelsLogo/85f466a7-7d17-4ce8-bee6-13da4ff5deb1/default"
   },
   {
+    "id": "niche_tv",
+    "nameFa": "نیچ تی‌وی",
+    "nameEn": "Niche TV",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "http://live.redtraffic.xyz/fetish.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://novin.live/logo.png"
+  },
+  {
     "id": "persiana_rap",
     "nameFa": "پرشیانا رپ",
     "nameEn": "Persiana Rap",
@@ -5032,6 +5186,20 @@
       }
     ],
     "logo": "https://i.imgur.com/AkFFrS7.png"
+  },
+  {
+    "id": "pivot_plus",
+    "nameFa": "پیوت پلاس",
+    "nameEn": "Pivot Plus",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "http://live.redtraffic.xyz/pov.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
   },
   {
     "id": "persiana_china",
@@ -5399,6 +5567,20 @@
     "logo": "https://i.imgur.com/tkUjnWD.png"
   },
   {
+    "id": "nordic_view",
+    "nameFa": "نوردیک ویو",
+    "nameEn": "Nordic View",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "http://live.redtraffic.xyz/russian.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/q0rCXDs.png"
+  },
+  {
     "id": "ayaz_tv",
     "nameFa": "ایاز تی‌وی",
     "nameEn": "Ayaz TV",
@@ -5668,6 +5850,20 @@
       }
     ],
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png"
+  },
+  {
+    "id": "bbc_earth",
+    "nameFa": "بی‌بی‌سی ارت",
+    "nameEn": "BBC Earth",
+    "category": "مستند",
+    "sources": [
+      {
+        "url": "https://jmp2.uk/plu-656535fc2c46f30008870fae.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/55RpaF3.png"
   },
   {
     "id": "hispan_tv",
@@ -6119,6 +6315,20 @@
     ]
   },
   {
+    "id": "nineties_throwback",
+    "nameFa": "ناینتیز تراوبک",
+    "nameEn": "90s Throwback",
+    "category": "فیلم و سریال",
+    "sources": [
+      {
+        "url": "https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/tkUjnWD.png"
+  },
+  {
     "id": "mohabat_tv",
     "nameFa": "محبت تی‌وی",
     "nameEn": "Mohabat TV",
@@ -6145,6 +6355,20 @@
         "region": "worldwide"
       }
     ]
+  },
+  {
+    "id": "coral_tv",
+    "nameFa": "کورال تی‌وی",
+    "nameEn": "Coral TV",
+    "category": "سرگرمی",
+    "sources": [
+      {
+        "url": "http://live.redtraffic.xyz/latina.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ],
+    "logo": "https://i.imgur.com/5KlJk5n.png"
   },
   {
     "id": "asil_tv",
