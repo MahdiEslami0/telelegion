@@ -68,5 +68,33 @@ jobs:
             echo "waiting for release $TAG…"; sleep 20
           done
           gh release upload "$TAG" dist/* --clobber
-          # Everything is attached now: make the release public and latest.
-          gh release edit "$TAG" --draft=false --latest
+
+          # Publish only once every platform's file is attached: an upload
+          # from the Mac can still be running (or have failed), and a public
+          # release missing a platform's file can't update that platform.
+          version="${TAG#v}"
+          required=(
+            "Telelegion-$version-android-arm64-v8a.apk"
+            "Telelegion-$version-android-armeabi-v7a.apk"
+            "Telelegion-$version-android-x86_64.apk"
+            "Telelegion-$version-android-universal.apk"
+            "Telelegion-$version-macos.dmg"
+            "Telelegion-$version-ios-unsigned.ipa"
+            "Telelegion-$version-windows-x64-setup.exe"
+            "SHA256SUMS.txt"
+          )
+          for i in $(seq 1 45); do
+            have=$(gh release view "$TAG" --json assets -q '.assets[] | select(.state == "uploaded") | .name')
+            missing=()
+            for f in "${required[@]}"; do
+              grep -qxF "$f" <<<"$have" || missing+=("$f")
+            done
+            if [ ${#missing[@]} -eq 0 ]; then
+              gh release edit "$TAG" --draft=false --latest
+              echo "Published $TAG."
+              exit 0
+            fi
+            echo "waiting for: ${missing[*]}"; sleep 20
+          done
+          echo "::error::$TAG is still missing ${missing[*]}; left as a draft. Upload them, then publish it."
+          exit 1

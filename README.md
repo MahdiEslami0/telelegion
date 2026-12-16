@@ -149,12 +149,13 @@ validate the file before pushing.
 2. Commit, then push a `v1.1.0` tag. The tag starts
    `.github/workflows/windows-release.yml`, which builds the Windows installer and
    portable zip.
-3. Build the Android, iOS and macOS files and create a **draft** release for the
-   tag (`gh release create v1.1.0 --draft --verify-tag …`), with files named as in
-   the table above.
-4. When the Windows files are built, the workflow attaches them and publishes the
-   draft. Installed apps only see the release from that point, so every platform
-   finds its file and offers to update.
+3. Run `tool/release.sh notes.md` on a Mac. It builds the Android, iOS and macOS
+   files and uploads them to a **draft** release for the tag, retrying until every
+   file is there.
+4. The workflow attaches the Windows files and publishes the draft only once every
+   platform's file is on it (if something is still missing after about 15 minutes
+   it leaves the draft unpublished and fails). Installed apps only see the release
+   from that point, so every platform finds its file and offers to update.
 
 Android release builds are signed with the upload key referenced by
 `app/android/key.properties` (not in git). **Every future release must use the same
