@@ -30,7 +30,7 @@ Future<void> checkForUpdates(
       if (manual) say('شما آخرین نسخه را دارید');
       return;
     }
-    await _showUpdateDialog(context, release, say);
+    await _showUpdateDialog(context, release, say, manual: manual);
   } catch (_) {
     if (manual) say('بررسی به‌روزرسانی ناموفق بود — اتصال را بررسی کنید');
   } finally {
@@ -41,10 +41,24 @@ Future<void> checkForUpdates(
 Future<void> _showUpdateDialog(
   BuildContext context,
   AppRelease release,
-  void Function(String) say,
-) async {
+  void Function(String) say, {
+  required bool manual,
+}) async {
   final asset = await _service.assetFor(release);
   if (!context.mounted) return;
+  // A release can be visible before this platform's file is attached (the
+  // Windows build is uploaded by CI). Sending people to GitHub then would
+  // skip the in-app install, so wait for the file instead: automatic checks
+  // stay quiet and the next launch offers the update.
+  if (asset == null && UpdateService.selfInstalls) {
+    if (manual) {
+      say(
+        'نسخه ${faDigits(release.version)} منتشر شده و فایل این سیستم در حال '
+        'آماده‌سازی است — چند دقیقه دیگر دوباره امتحان کنید',
+      );
+    }
+    return;
+  }
   final canInstall = asset != null;
 
   final choice = await showDialog<String>(

@@ -1,11 +1,16 @@
 # Builds the Windows app (installer + portable zip) and attaches it to a
 # GitHub release. Windows can't be cross-compiled from macOS, so this is the
 # only place the Windows build is produced.
+#
+# Releases are created as drafts, so installed apps never see a release whose
+# Windows files are still building. Pushing the version tag starts this
+# workflow; once the files are attached it publishes the draft (see
+# "Releasing a new version" in README.md).
 name: Windows release build
 
 on:
-  release:
-    types: [published]
+  push:
+    tags: ['v*']
   workflow_dispatch:
     inputs:
       tag:
@@ -19,14 +24,14 @@ jobs:
   windows:
     runs-on: windows-latest
     env:
-      TAG: ${{ github.event.release.tag_name || inputs.tag }}
+      TAG: ${{ inputs.tag || github.ref_name }}
     defaults:
       run:
         working-directory: app
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.release.tag_name || inputs.tag }}
+          ref: ${{ inputs.tag || github.ref_name }}
 
       - uses: subosito/flutter-action@v2
         with:
@@ -51,8 +56,17 @@ jobs:
           Compress-Archive -Path "$release\*" `
             -DestinationPath "dist\Telelegion-$version-windows-x64-portable.zip"
 
-      - name: Attach to release
+      - name: Attach to release and publish it
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release upload "$TAG" dist/* --clobber
+        run: |
+          # The draft is created from the Mac right after the tag is pushed;
+          # give it time to appear.
+          for i in $(seq 1 30); do
+            gh release view "$TAG" >/dev/null 2>&1 && break
+            echo "waiting for release $TAG…"; sleep 20
+          done
+          gh release upload "$TAG" dist/* --clobber
+          # Everything is attached now: make the release public and latest.
+          gh release edit "$TAG" --draft=false --latest

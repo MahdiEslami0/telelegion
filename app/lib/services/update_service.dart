@@ -109,7 +109,16 @@ class UpdateService {
     await prefs.setString(_dismissedKey, release.tag);
   }
 
-  /// The file this platform should download, or null (iOS: no self-install).
+  /// Whether this platform installs updates itself (all but iOS).
+  static bool get selfInstalls => switch (defaultTargetPlatform) {
+    TargetPlatform.android ||
+    TargetPlatform.macOS ||
+    TargetPlatform.windows => true,
+    _ => false,
+  };
+
+  /// The file this platform should download, or null (iOS: no self-install;
+  /// elsewhere: the build for this platform isn't attached yet).
   Future<ReleaseAsset?> assetFor(AppRelease release) async {
     ReleaseAsset? bySuffix(String suffix) {
       for (final a in release.assets) {

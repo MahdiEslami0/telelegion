@@ -146,11 +146,15 @@ validate the file before pushing.
 
 1. Bump `version:` in `app/pubspec.yaml` (for example `1.1.0+2`; the build number
    must go up for Android to accept the update).
-2. Build the Android, iOS and macOS files and publish a GitHub release tagged
-   `v1.1.0`, with files named as in the table above.
-3. Publishing the release triggers `.github/workflows/windows-release.yml`, which builds
-   the Windows installer and portable zip and attaches them to the release.
-4. Installed apps see the new release and offer to update.
+2. Commit, then push a `v1.1.0` tag. The tag starts
+   `.github/workflows/windows-release.yml`, which builds the Windows installer and
+   portable zip.
+3. Build the Android, iOS and macOS files and create a **draft** release for the
+   tag (`gh release create v1.1.0 --draft --verify-tag …`), with files named as in
+   the table above.
+4. When the Windows files are built, the workflow attaches them and publishes the
+   draft. Installed apps only see the release from that point, so every platform
+   finds its file and offers to update.
 
 Android release builds are signed with the upload key referenced by
 `app/android/key.properties` (not in git). **Every future release must use the same
