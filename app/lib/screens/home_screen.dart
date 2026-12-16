@@ -6,7 +6,7 @@ import '../services/app_settings.dart';
 import '../services/channel_repository.dart';
 import '../theme/app_theme.dart';
 import '../widgets/channel_tile.dart';
-import '../widgets/theme_mode_switch.dart';
+import '../widgets/settings_menu.dart';
 import '../widgets/update_prompt.dart';
 import 'player_screen.dart';
 
@@ -290,12 +290,7 @@ class _ChannelPane extends StatelessWidget {
               titleSpacing: hPad,
               title: const _Brand(),
               actions: [
-                IconButton(
-                  tooltip: 'بررسی به‌روزرسانی',
-                  icon: const Icon(Icons.system_update_rounded),
-                  onPressed: () => checkForUpdates(context, manual: true),
-                ),
-                const ThemeModeMenuButton(),
+                const SettingsMenuButton(),
                 SizedBox(width: hPad - 8),
               ],
             ),
@@ -728,14 +723,11 @@ class _CategoryDrawer extends StatelessWidget {
                   ],
                 ),
               ),
-              const Divider(height: 1),
+              const Divider(height: 1, indent: 28, endIndent: 28),
               const Padding(
-                padding: EdgeInsets.fromLTRB(16, 12, 16, 4),
-                child: ThemeModeSegmented(),
-              ),
-              const Padding(
-                padding: EdgeInsets.fromLTRB(16, 0, 8, 8),
-                child: VersionAndUpdateRow(),
+                padding: EdgeInsets.fromLTRB(12, 8, 12, 12),
+                // Same width as the drawer items, so the menu lines up.
+                child: SettingsMenuTile(width: 300 - 24),
               ),
             ],
           ),

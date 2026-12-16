@@ -180,33 +180,3 @@ Future<void> _showUpdateDialog(
     progress.dispose();
   }
 }
-
-/// "Version x · Check for updates" — used in the navigation drawer footer.
-class VersionAndUpdateRow extends StatelessWidget {
-  const VersionAndUpdateRow({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-    return Row(
-      children: [
-        Expanded(
-          child: FutureBuilder<String>(
-            future: _service.currentVersion(),
-            builder: (context, snap) => Text(
-              snap.hasData ? 'نسخه ${faDigits(snap.data!)}' : '',
-              style: theme.textTheme.labelMedium?.copyWith(
-                color: theme.colorScheme.onSurfaceVariant,
-              ),
-            ),
-          ),
-        ),
-        TextButton.icon(
-          onPressed: () => checkForUpdates(context, manual: true),
-          icon: const Icon(Icons.system_update_rounded, size: 18),
-          label: const Text('بررسی به‌روزرسانی'),
-        ),
-      ],
-    );
-  }
-}
