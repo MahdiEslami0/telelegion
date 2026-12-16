@@ -5,7 +5,7 @@
 <h1 align="center">Telelegion</h1>
 
 <p align="center">
-  Live satellite TV and radio for Persian-speaking audiences — 332 channels,<br>
+  Live satellite TV and radio for Persian-speaking audiences — 395 channels,<br>
   with the fastest stream source for every channel picked automatically.
 </p>
 

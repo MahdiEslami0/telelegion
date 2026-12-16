@@ -77,6 +77,11 @@
         "url": "https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL.m3u8",
         "label": "سرورمناسب ایران",
         "region": "iran"
+      },
+      {
+        "url": "https://live.livetvstream.co.uk/LS-63503-3/index.m3u8",
+        "label": "سرور LS-63503-3",
+        "region": "worldwide"
       }
     ],
     "logo": "https://i.imgur.com/55RpaF3.png"
@@ -500,6 +505,11 @@
       {
         "url": "https://live.presstv.co.uk/hls/ifilmfa.m3u8",
         "label": "سرور UK",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://live.presstv.co.uk/hls/ifilmen.m3u8",
+        "label": "سرور خارج EN",
         "region": "worldwide"
       }
     ],
@@ -1286,6 +1296,16 @@
         "url": "https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/t=3840/v=pv14/b=5070016/main.m3u8",
         "label": "سرورخارج2",
         "region": "worldwide"
+      },
+      {
+        "url": "https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/pc_hd_abr_v2.m3u8",
+        "label": "BBC ABR",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/mobile_wifi_main_hd_abr_v2.m3u8",
+        "label": "BBC mobile ABR",
+        "region": "worldwide"
       }
     ],
     "logo": "https://i.imgur.com/4uTMnPb.png"
@@ -1342,6 +1362,11 @@
       {
         "url": "https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/master.m3u8",
         "label": "سرور2",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8",
+        "label": "Akamai playlist",
         "region": "worldwide"
       }
     ],
@@ -1542,6 +1567,16 @@
         "url": "https://live-hls-web-aja.getaj.net/AJA/index.m3u8",
         "label": "اصلی",
         "region": "unknown"
+      },
+      {
+        "url": "https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8",
+        "label": "Apps CDN",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8",
+        "label": "Apps CDN 01",
+        "region": "worldwide"
       }
     ],
     "logo": "https://dtil.tmsimg.com/assets/s159135_ld_h15_aa.png?lock=720x540"
@@ -1612,6 +1647,11 @@
         "url": "https://behnood-ai.behizaman0.workers.dev/?url=https://phd2hls.persiana.live/hls/stream.m3u8",
         "label": "اصلی",
         "region": "unknown"
+      },
+      {
+        "url": "https://phd2hls.persiana.live/hls/stream.m3u8",
+        "label": "مستقیم",
+        "region": "worldwide"
       }
     ],
     "logo": "https://i.imgur.com/tkUjnWD.png"
@@ -1847,6 +1887,11 @@
         "url": "https://twohls.persiana.live/hls/stream.m3u8",
         "label": "اصلی",
         "region": "unknown"
+      },
+      {
+        "url": "https://realhls.persiana.live/hls/stream.m3u8",
+        "label": "سرور ۲",
+        "region": "worldwide"
       }
     ],
     "logo": "https://i.imgur.com/tkUjnWD.png"
@@ -2244,6 +2289,11 @@
         "url": "https://live.rudaw.net/hls/rudaw-tv/master.m3u8",
         "label": "اصلی",
         "region": "unknown"
+      },
+      {
+        "url": "https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8",
+        "label": "Akamai",
+        "region": "worldwide"
       }
     ],
     "logo": "https://i.imgur.com/Zo3IWOn.png"
@@ -2286,6 +2336,11 @@
         "url": "https://hls.tapeshtv.live/hls/stream.m3u8",
         "label": "اصلی",
         "region": "unknown"
+      },
+      {
+        "url": "https://iptv.tapesh.tv/tapesh/playlist.m3u8",
+        "label": "رسمی tapesh.tv",
+        "region": "worldwide"
       }
     ],
     "logo": "https://i.imgur.com/q0rCXDs.png"
@@ -3420,9 +3475,9 @@
     "category": "کوردی",
     "sources": [
       {
-        "url": "https://d1x82nydcxndze.cloudfront.net/live/index.m3u8",
+        "url": "https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8",
         "label": "اصلی",
-        "region": "unknown"
+        "region": "worldwide"
       }
     ],
     "logo": "https://i.imgur.com/9QWs2ms.png"
@@ -3891,6 +3946,16 @@
         "url": "https://stream.skynewsarabia.com/hls/sna_720.m3u8",
         "label": "اصلی",
         "region": "unknown"
+      },
+      {
+        "url": "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8",
+        "label": "افقی ۱۰۸۰",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://stream.skynewsarabia.com/hls/sna.m3u8",
+        "label": "SNA HLS",
+        "region": "worldwide"
       }
     ],
     "logo": "https://i.imgur.com/SvjU4h6.png"
@@ -4179,6 +4244,11 @@
         "url": "https://kurdsat-news.akamaized.net/hls/kurdsat-news.m3u8",
         "label": "اصلی",
         "region": "unknown"
+      },
+      {
+        "url": "https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8",
+        "label": "Akamai",
+        "region": "worldwide"
       }
     ],
     "logo": "https://i.imgur.com/F3XRwkt.png"
@@ -5609,6 +5679,11 @@
         "url": "https://cdnlive.presstv.ir/live/smil:live.smil/playlist.m3u8",
         "label": "اصلی",
         "region": "unknown"
+      },
+      {
+        "url": "https://live.presstv.co.uk/hls/hispantv.m3u8",
+        "label": "سرور خارج",
+        "region": "worldwide"
       }
     ],
     "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Hispantv_logo.jpg"
@@ -5623,6 +5698,11 @@
         "url": "https://live.presstv.ir/hls/presstv_5_482/index.m3u8",
         "label": "اصلی",
         "region": "unknown"
+      },
+      {
+        "url": "https://live.presstv.co.uk/hls/presstv_5_482/index.m3u8",
+        "label": "سرور خارج",
+        "region": "worldwide"
       }
     ],
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/%D9%84%D9%88%DA%AF%D9%88_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86_%D9%BE%D8%B1%D8%B3.jpg/960px-%D9%84%D9%88%DA%AF%D9%88_%D8%A7%DB%8C%D8%B1%D8%A7%D9%86_%D9%BE%D8%B1%D8%B3.jpg"
@@ -5808,5 +5888,486 @@
       }
     ],
     "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png"
+  },
+  {
+    "id": "al_alam",
+    "nameFa": "العالم",
+    "nameEn": "Al Alam",
+    "category": "عربی",
+    "logo": "https://i.imgur.com/Zdi31dy.png",
+    "sources": [
+      {
+        "url": "https://live2.alalam.ir/alalam.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ]
+  },
+  {
+    "id": "mihan_tv",
+    "nameFa": "میهن تی‌وی",
+    "nameEn": "Mihan TV",
+    "category": "اخبار",
+    "logo": "https://i.imgur.com/XEMsM7w.png",
+    "sources": [
+      {
+        "url": "https://iptv.mihantv.com/mihantv/playlist.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ]
+  },
+  {
+    "id": "irane_farda_tv",
+    "nameFa": "ایران فردا",
+    "nameEn": "Irane Farda TV",
+    "category": "اخبار",
+    "logo": "https://i.imgur.com/ixgcgZY.png",
+    "sources": [
+      {
+        "url": "https://iranefardalive.com/stream/live.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ]
+  },
+  {
+    "id": "nic_tv",
+    "nameFa": "کنگره ملی ایرانیان",
+    "nameEn": "National Iranian Congress TV",
+    "category": "اخبار",
+    "logo": "https://iraniancongress.com/tv/logo.png",
+    "sources": [
+      {
+        "url": "https://tv.iraniancongress.com/stream/tv.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ]
+  },
+  {
+    "id": "didgah_tv",
+    "nameFa": "دیدگاه تی‌وی",
+    "nameEn": "Didgah TV",
+    "category": "اخبار",
+    "logo": "https://i.imgur.com/3SeAyBS.png",
+    "sources": [
+      {
+        "url": "https://media.streambrothers.com:1936/8276/8276/playlist.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ]
+  },
+  {
+    "id": "persiana_folk",
+    "nameFa": "پرشیانا فولک",
+    "nameEn": "Persiana Folk",
+    "category": "پرشیانا",
+    "logo": "https://www.persianagroup.tv/assets/logos/folk.png",
+    "sources": [
+      {
+        "url": "https://sonhls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ]
+  },
+  {
+    "id": "persiana_latino",
+    "nameFa": "پرشیانا لاتینو",
+    "nameEn": "Persiana Latino",
+    "category": "پرشیانا",
+    "logo": "https://i.imgur.com/tkUjnWD.png",
+    "sources": [
+      {
+        "url": "https://latinohls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ]
+  },
+  {
+    "id": "persiana_4afghanistan",
+    "nameFa": "فور افغانستان",
+    "nameEn": "4 Afghanistan",
+    "category": "پرشیانا",
+    "logo": "https://i.imgur.com/tkUjnWD.png",
+    "sources": [
+      {
+        "url": "https://4afghls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      },
+      {
+        "url": "https://4afghls.wns.live/hls/stream.m3u8",
+        "label": "سرور ۲",
+        "region": "worldwide"
+      }
+    ]
+  },
+  {
+    "id": "channel_one_persiana",
+    "nameFa": "چنل وان",
+    "nameEn": "Channel One",
+    "category": "پرشیانا",
+    "logo": "https://i.imgur.com/tkUjnWD.png",
+    "sources": [
+      {
+        "url": "https://pemirateshls.persiana.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ]
+  },
+  {
+    "id": "bravo_farsi_tv",
+    "nameFa": "براوو فارسی",
+    "nameEn": "Bravo Farsi TV",
+    "category": "سرگرمی",
+    "logo": "https://i.imgur.com/q0rCXDs.png",
+    "sources": [
+      {
+        "url": "https://bravoohls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ]
+  },
+  {
+    "id": "rta",
+    "nameFa": "رادیو تلویزیون ملی افغانستان",
+    "nameEn": "RTA",
+    "category": "افغانستان",
+    "logo": "https://i.imgur.com/pJU2KPh.png",
+    "sources": [
+      {
+        "url": "https://rta-tv.akamaized.net/live/SD/RTA-1/RTA/RTA-1.m3u8",
+        "label": "Akamai",
+        "region": "worldwide"
+      }
+    ]
+  },
+  {
+    "id": "rta_education",
+    "nameFa": "آر تی ای آموزش",
+    "nameEn": "RTA Education",
+    "category": "افغانستان",
+    "logo": "https://i.imgur.com/pJU2KPh.png",
+    "sources": [
+      {
+        "url": "https://rta-tv.akamaized.net/live/SD/RTA-4/RTA/RTA-4.m3u8",
+        "label": "Akamai",
+        "region": "worldwide"
+      }
+    ]
+  },
+  {
+    "id": "maawj_tv",
+    "nameFa": "موج تی‌وی",
+    "nameEn": "Maawj TV",
+    "category": "افغانستان",
+    "logo": "https://maawj.tv/wp-content/uploads/2025/03/favicon.png",
+    "sources": [
+      {
+        "url": "https://maawjhls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ]
+  },
+  {
+    "id": "tamadon_tv",
+    "nameFa": "تمدن تی‌وی",
+    "nameEn": "Tamadon TV",
+    "category": "افغانستان",
+    "logo": "https://i.imgur.com/edGyj5H.png",
+    "sources": [
+      {
+        "url": "https://hls.tamadon.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ]
+  },
+  {
+    "id": "kayhan_tv",
+    "nameFa": "کیهان تی‌وی",
+    "nameEn": "Kayhan TV",
+    "category": "افغانستان",
+    "logo": "https://i.imgur.com/2MDjU7x.png",
+    "sources": [
+      {
+        "url": "https://playout395.livestreamingcdn.com/live/Stream1/playlist.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ]
+  },
+  {
+    "id": "nejat_tv",
+    "nameFa": "نجات تی‌وی",
+    "nameEn": "TBN Nejat TV",
+    "category": "مذهبی",
+    "logo": "https://i.imgur.com/e4WffQA.png",
+    "sources": [
+      {
+        "url": "https://hls.nejat.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ]
+  },
+  {
+    "id": "mohabat_tv",
+    "nameFa": "محبت تی‌وی",
+    "nameEn": "Mohabat TV",
+    "category": "مذهبی",
+    "logo": "https://i.imgur.com/Ig0SPev.png",
+    "sources": [
+      {
+        "url": "https://mohabathls.wns.live/hls/stream.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ]
+  },
+  {
+    "id": "payvand_tv",
+    "nameFa": "پیوند تی‌وی",
+    "nameEn": "Payvand TV",
+    "category": "مذهبی",
+    "logo": "https://i.imgur.com/o2Ww77N.png",
+    "sources": [
+      {
+        "url": "https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ]
+  },
+  {
+    "id": "asil_tv",
+    "nameFa": "اصیل تی‌وی",
+    "nameEn": "Asil TV",
+    "category": "سرگرمی",
+    "logo": "",
+    "sources": [
+      {
+        "url": "https://live.asil.tv/asiltv/index.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ]
+  },
+  {
+    "id": "assirat_tv",
+    "nameFa": "الصراط",
+    "nameEn": "Assirat TV",
+    "category": "مذهبی",
+    "logo": "",
+    "sources": [
+      {
+        "url": "https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ]
+  },
+  {
+    "id": "iran_jewish_tv",
+    "nameFa": "ایران جوییش تی‌وی",
+    "nameEn": "Iran Jewish TV",
+    "category": "مذهبی",
+    "logo": "",
+    "sources": [
+      {
+        "url": "http://iran620.com:1935/live/IranJewishTv/playlist.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ]
+  },
+  {
+    "id": "payam_javan_tv",
+    "nameFa": "پیام جوان",
+    "nameEn": "Payam Javan TV",
+    "category": "مذهبی",
+    "logo": "https://payamjavan.com/wp-content/uploads/2019/05/logo-Payam-Javan.png",
+    "sources": [
+      {
+        "url": "https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/playlist.m3u8",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ]
+  },
+  {
+    "id": "sarbedaran_tv",
+    "nameFa": "سربداران",
+    "nameEn": "Sarbedaran",
+    "category": "استانی",
+    "logo": "https://static.telewebion.com/channelsLogo/ad6e035d-4215-4d88-a25e-da6ff8e0526f/default",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/sarbedaran/live/playlist.m3u8",
+        "label": "تلوبیون",
+        "region": "iran"
+      }
+    ]
+  },
+  {
+    "id": "tekyemadahi_tv",
+    "nameFa": "تکیه مداحی",
+    "nameEn": "Tekyemadahi",
+    "category": "مذهبی",
+    "logo": "",
+    "sources": [
+      {
+        "url": "https://ncdn.telewebion.ir/tekyemadahi/live/playlist.m3u8",
+        "label": "تلوبیون",
+        "region": "iran"
+      }
+    ]
+  },
+  {
+    "id": "irib_radio_iran",
+    "nameFa": "رادیو ایران",
+    "nameEn": "IRIB Radio Iran",
+    "category": "رادیو - اخبار",
+    "logo": "",
+    "sources": [
+      {
+        "url": "https://s1cdn3.iranseda.ir/liveedge/radio-iran/playlist.m3u8",
+        "label": "ایران‌صدا",
+        "region": "iran"
+      }
+    ]
+  },
+  {
+    "id": "irib_radio_javan",
+    "nameFa": "رادیو جوان",
+    "nameEn": "IRIB Radio Javan",
+    "category": "رادیو - موزیک",
+    "logo": "",
+    "sources": [
+      {
+        "url": "https://s1cdn3.iranseda.ir/liveedge/radio-javan/playlist.m3u8",
+        "label": "ایران‌صدا",
+        "region": "iran"
+      }
+    ]
+  },
+  {
+    "id": "irib_radio_payam",
+    "nameFa": "رادیو پیام",
+    "nameEn": "IRIB Radio Payam",
+    "category": "رادیو - اخبار",
+    "logo": "",
+    "sources": [
+      {
+        "url": "https://s1cdn3.iranseda.ir/liveedge/radio-payam/playlist.m3u8",
+        "label": "ایران‌صدا",
+        "region": "iran"
+      }
+    ]
+  },
+  {
+    "id": "irib_radio_varzesh",
+    "nameFa": "رادیو ورزش",
+    "nameEn": "IRIB Radio Varzesh",
+    "category": "رادیو - اخبار",
+    "logo": "",
+    "sources": [
+      {
+        "url": "https://s1cdn3.iranseda.ir/liveedge/radio-varzesh/playlist.m3u8",
+        "label": "ایران‌صدا",
+        "region": "iran"
+      }
+    ]
+  },
+  {
+    "id": "irib_radio_farhang",
+    "nameFa": "رادیو فرهنگ",
+    "nameEn": "IRIB Radio Farhang",
+    "category": "رادیو - اخبار",
+    "logo": "",
+    "sources": [
+      {
+        "url": "https://s1cdn3.iranseda.ir/liveedge/radio-farhang/playlist.m3u8",
+        "label": "ایران‌صدا",
+        "region": "iran"
+      }
+    ]
+  },
+  {
+    "id": "irib_radio_namayesh",
+    "nameFa": "رادیو نمایش",
+    "nameEn": "IRIB Radio Namayesh",
+    "category": "رادیو - اخبار",
+    "logo": "",
+    "sources": [
+      {
+        "url": "https://s1cdn3.iranseda.ir/liveedge/radio-namayesh/playlist.m3u8",
+        "label": "ایران‌صدا",
+        "region": "iran"
+      }
+    ]
+  },
+  {
+    "id": "irib_radio_tehran",
+    "nameFa": "رادیو تهران",
+    "nameEn": "IRIB Radio Tehran",
+    "category": "رادیو - اخبار",
+    "logo": "",
+    "sources": [
+      {
+        "url": "https://s1cdn3.iranseda.ir/liveedge/radio-tehran/playlist.m3u8",
+        "label": "ایران‌صدا",
+        "region": "iran"
+      }
+    ]
+  },
+  {
+    "id": "irib_radio_maaref",
+    "nameFa": "رادیو معارف",
+    "nameEn": "IRIB Radio Maaref",
+    "category": "رادیو - مذهبی",
+    "logo": "",
+    "sources": [
+      {
+        "url": "https://s1cdn3.iranseda.ir/liveedge/radio-maaref/playlist.m3u8",
+        "label": "ایران‌صدا",
+        "region": "iran"
+      }
+    ]
+  },
+  {
+    "id": "irib_radio_quran",
+    "nameFa": "رادیو قرآن",
+    "nameEn": "IRIB Radio Quran",
+    "category": "رادیو - مذهبی",
+    "logo": "",
+    "sources": [
+      {
+        "url": "https://s1cdn3.iranseda.ir/liveedge/radio-quran/playlist.m3u8",
+        "label": "ایران‌صدا",
+        "region": "iran"
+      }
+    ]
+  },
+  {
+    "id": "radio_mojahed",
+    "nameFa": "رادیو مجاهد",
+    "nameEn": "Radio Mojahed",
+    "category": "رادیو - اخبار",
+    "logo": "",
+    "sources": [
+      {
+        "url": "https://s2.radio.co/s830691c74/listen",
+        "label": "اصلی",
+        "region": "worldwide"
+      }
+    ]
   }
 ]
